@@ -144,7 +144,19 @@ I built the whole product on Forge: **UI Kit 2** for both surfaces, resolver fun
 
 ## How it meets the main technology requirement
 
-MoMoOps Guardian is an Atlassian Forge app that runs entirely on Atlassian: **UI Kit 2** interfaces inside Jira Service Management and Confluence, a **Rovo Agent**, **Atlassian MCP** tools, **Teamwork Graph** context and Forge hosted storage. There is no external service, no outbound network and no third-party data store — every Atlassian API call runs as the signed-in user.
+MoMoOps Guardian is built as an Atlassian Forge app. There's no separate backend or hosted service — the app code runs on Forge functions, the data lives in Forge KVS, and both user interfaces are UI Kit 2 screens running inside Atlassian products.
+
+Here's what each product does in the project:
+
+- **Jira Service Management** is the main surface. The MoMoOps Guardian issue panel sits on a dispute ticket and shows the confidence badge, transaction telemetry, policy checks, graph context and the action buttons. I used the JSM request APIs to create the three seeded disputes and to post internal notes on them.
+- **Jira** is the required app for the install. The panel works on ordinary Jira issues too, and the Jira REST API supplies issue details, status, labels and comments. The duplicate-payout test is a normal Jira ticket.
+- **Confluence** holds the policy and the evidence. The one-click seeder creates the *East Africa Mobile Money Reversal & AML SOP 2026* page and the reconciliation audit log page. The Command Center is a Confluence global page, and I append audit rows through the Confluence API so the log is versioned as well as hash-chained in Forge storage.
+- **Teamwork Graph** supplies the context around a dispute — related tickets, the governing policy page and the escalation owners. I query it through curated GraphQL. When a new site hasn't indexed yet, or the graph scopes aren't granted, the app falls back to Jira JQL and Confluence CQL and shows which source it used.
+- **Rovo** is the **MoMo Compliance Triage Officer** (`rovo:agent`). It runs six `action` modules — verify transaction, audit against the SOP, create a reconciliation record, queue status, threshold check, corridor liquidity. It audits, cites clauses and escalates amber cases, but it can't approve them. The panel also opens Rovo chat with a pre-filled prompt.
+- **Atlassian MCP** (`rovo:mcp`) exposes three of those actions as read-only tools at the Forge-hosted endpoint. I connected an external MCP client with OAuth to check corridor liquidity and validate reversal thresholds.
+- **UI Kit 2** (`@forge/react`) renders the issue panel and Command Center, and **Forge KVS** stores the seed state, policy snapshot, transactions and the hash-chained audit records.
+
+I didn't use Bitbucket — the app has no code-repository integration. Every Atlassian API call runs with `api.asUser()`, so product permissions apply and no external service or data store is involved.
 
 ## Testing instructions or credentials the judges need
 

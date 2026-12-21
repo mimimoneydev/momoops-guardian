@@ -87,60 +87,55 @@ Atlassian Forge, UI Kit 2 (`@forge/react`), TypeScript, React 18, Node.js 22, `@
 
 ## Inspiration
 
-I kept coming back to the same scene. A customer sends money through mobile money and it doesn't arrive. Support sees a stuck ticket in Jira Service Management. Treasury has the float position somewhere else. Compliance has the KYC Tier-1 limit and the AML clauses in a Confluence page that nobody opens during a ticket triage. Everyone is doing their job, and the customer is still waiting — or worse, a settled transaction gets refunded twice because nobody checked.
+I started this with a question I kept hearing from support teams: a customer pays into mobile money, the merchant never gets the money, and nobody can say for sure whether it's safe to refund. In Uganda, Kenya and Tanzania the ticket sits in Jira Service Management. The corridor limits and KYC rules live in a Confluence page. Treasury has the float numbers somewhere else. Everyone has a piece of the answer, and the customer is still waiting.
 
-When I read the Codegeist theme, **"Build with context. Ship with confidence,"** I thought about how much of that context Atlassian already holds: the ticket, the policy page, the people, the history. It's just scattered across products. I wanted one place that turns that context into a decision a regulated business can defend: here is the corridor limit, here is the clause, here is who signed off, here is the hash.
+When I read the Codegeist theme — Build with context. Ship with confidence — I realised the context was already there. It was just spread across three tools. What I wanted was one screen that says: here's the transaction, here's the rule, here's who has to sign off. And I did not want an AI that quietly approves refunds. In a business that moves real money, that would be the wrong kind of clever.
 
 ## What it does
 
-MoMoOps Guardian joins Support, Compliance and Treasury in one controlled workflow:
+MoMoOps Guardian is a Forge app with two surfaces. In a Jira or JSM issue, the MoMoOps Guardian panel shows a confidence badge — green, amber or red — plus the transaction telemetry: amount, telco reference, whether the wallet was debited, whether the merchant was settled, SLA countdown. Under that it runs Rovo policy checks against the Confluence SOP and quotes the exact clause for each one. SOP-4.1 for a telco timeout under the limit, SOP-4.2 and SOP-6.2 for a KYC Tier-1 hold, SOP-5.1 for a settled duplicate. Teamwork Graph adds the related disputes, the policy page and the people to escalate to.
 
-- **JSM / Jira issue panel** — a settlement confidence badge (green / amber / red), live transaction telemetry (transaction ID, telco reference, corridor, amount, wallet debited / unsettled, SLA countdown), Rovo policy checks with exact Confluence clause citations (`SOP-4.1`, `SOP-5.1`, `SOP-6.1`, `SOP-4.2`, `SOP-4.3`, `SOP-6.2`), Teamwork Graph context (related disputes, governing policy page, escalation owners) and one-click actions: **Run Rovo Compliance Audit**, **Approve & Log Reversal to Confluence**, **Review & Sign Off Reversal / Top-Up**.
-- **Confluence Command Center** — an executive view of open disputes and disputed volume (USD equivalent plus UGX/KES/TZS exposure), SLA compliance, corridor float health (UGX 214%, KES 171%, **TZS CRITICAL 46%** with a Treasury top-up alert), active disputes and the hash-chained reconciliation audit log.
-- **Rovo Agent — MoMo Compliance Triage Officer** — audits a dispute against the Confluence SOP, cites the clauses and limits, refuses duplicate payouts, **never self-approves an amber case** (it escalates to a named human), and logs compliant reconciliation records.
-- **Atlassian MCP tools** — the same policy engine as three read-only tools for external AI clients (Claude Code, Cursor, Claude Desktop) and Rovo Studio custom agents: `get_dispute_queue_status`, `validate_reversal_threshold`, `check_corridor_liquidity`.
-- **One-click demo seeder** — creates the Confluence SOP, the reconciliation audit log page and three live disputes (UGX telco timeout → green, KES KYC hold → amber, TZS float delay → amber) plus a settled-transaction registry entry for the duplicate-payout test. Idempotent.
+The green path is one click: run the audit, then approve and log the reversal. It writes an audit row and a Jira note, and the approve button turns into "Reversal Already Logged" — a second approval is refused. One dispute, one payout. Amber is deliberately not one click: a named compliance officer or treasury approver has to confirm in the panel.
 
-The core rule: **one dispute, one payout.** A second approval is rejected and recorded as blocked. The Rovo Agent can read, cite and escalate — it cannot approve money movement.
+The Confluence Command Center is the other half. It shows open disputes, disputed volume, SLA compliance, corridor float health — TZS is at 46% in the demo, which triggers a Treasury top-up alert — and the hash-chained reconciliation log. I also exposed three read-only tools through Atlassian MCP so Claude Code or Cursor can check corridor liquidity or test a reversal threshold before anyone tries to approve anything.
 
 ## How we built it
 
-It's a Forge app end to end. The frontends are **UI Kit 2** React screens (`issue-panel.tsx`, `command-center.tsx`) talking to five resolver handlers (`getIssuePanelData`, `runComplianceAudit`, `approveAndLogReversal`, `seedDemoData`, `getCommandCenterData`). Behind them sit plain TypeScript services: `panelService` (orchestration), `momoEngine` (seeding, deterministic policy assessment, approvals, SHA-256 hash-chained audit log, KPIs), `teamworkGraph` (curated GraphQL with a Jira JQL + Confluence CQL fallback) and `atlassian.ts` (Jira / JSM / Confluence REST helpers called with `api.asUser()`).
+It's a Forge app end to end. The two frontends are UI Kit 2 screens written in TSX — issue-panel.tsx and command-center.tsx — and they talk to five resolver handlers. Everything interesting lives in momoEngine.ts: the idempotent seeder, the deterministic assessment, the approval flow and the SHA-256 hash chain. I kept that engine free of UI concerns so the panel, the Command Center, the Rovo actions and the MCP tools all call the same code.
 
-I kept one policy engine and put many surfaces on top of it: the panel, the Command Center, the six Rovo actions (`verify-momo-transaction`, `audit-compliance-policy`, `create-reconciliation-record`, `get_dispute_queue_status`, `validate_reversal_threshold`, `check_corridor_liquidity`) and the three MCP tools. The backend **re-checks the policy assessment inside `create-reconciliation-record`** rather than trusting what the agent or the client says.
+There are six Rovo actions behind the MoMo Compliance Triage Officer and three tools behind rovo:mcp. I added a server-side policy re-check inside create-reconciliation-record rather than trusting what the agent or an external client asks for. The agent can audit and escalate; it cannot approve an amber case or pay a duplicate.
 
-Every decision is written to three places: the Forge KVS audit chain (each record hashes the previous one), an append-only row on the Confluence audit page, and an internal note on the Jira ticket. The app is deployed to production (v4.0.0), submitted to the Atlassian Marketplace, and the whole demo was recorded live on the real site — the 3:52 video, 14 screenshots and the animated architecture / data-flow diagrams in the README all come from the running app.
+The seeder creates the SOP, the audit page and three disputes in one click. I ran the whole thing against a real Jira and Confluence site, including Rovo chat and an external MCP client with OAuth, and recorded the demo there rather than against a mock. That's why the ticket keys and hash prefixes in the video are real ones.
 
 ## Challenges we ran into
 
-- **Multi-app compatibility has sharp edges.** Jira is required and Confluence is optional in one app, which means it must be listed as a paid app and is restricted to a single site. Once licensing was enabled for the Marketplace listing, the Developer Console disabled installation-link sharing — so I registered a separate unlicensed judging copy (`momoops-guardian-demo`) and generated the judges' link from that. The README explains the difference.
-- **Teamwork Graph is still indexing on a fresh site.** The app shows its source badge honestly and falls back to Jira JQL + Confluence CQL automatically, so the linked tickets, SOP and owners still appear.
-- **Forge manifest quirks.** Rovo actions use the `action` module key (not `rovo:action`); the agent name is limited to 30 characters (hence **MoMo Compliance Triage Officer**); `nodejs22.x` is the runtime; `app.rovo` metadata is required from 2027-01-05 but rejected by CLI 16.2.0's bundled schema, so it is documented and omitted for now.
-- **Keeping the AI out of the approval seat.** Early on the agent could be nudged to "approve" an amber case in its text. The fix was structural, not prompt-only: the backend refuses `APPROVE` for anything that is not `READY_TO_REVERSE`, returns `requiresHumanSignOff: true` for amber and `blocked: true` for duplicates, and a second approval is rejected with a recorded reason.
-- **Rovo chat didn't open from the panel on some JSM modules.** The panel detects this and shows a hint to open Rovo chat and select the agent, instead of dead-ending.
+The multi-app setup was the first headache. I wanted Jira Service Management and Confluence in one app, which means Jira is required and Confluence is optional. Atlassian currently allows that only as a paid listing on a single site, and once I enabled licensing and submitted the listing, the Developer Console switched off installation-link sharing. I got around it by registering a separate unlicensed copy for the judges. It's the same code with its own storage, which also means the demo data on the two builds is different. I should have worked that out before submission; I lost a day to it.
+
+Teamwork Graph was the second. A fresh site takes a while to index, and the scopes are per object type now rather than the old read:graph:jira style. I made graph enrichment optional and kept a Jira JQL plus Confluence CQL fallback behind it, so the panel still shows linked tickets and the SOP when the graph is empty.
+
+The manifest had its own small traps: the module key is action, not rovo:action; the agent name is capped at 30 characters, which is why it's called MoMo Compliance Triage Officer; and app.rovo metadata is coming in January 2027 but the CLI I'm on still rejects it. I also had to stop the agent from being talked into approving an amber case. That one needed a server-side check. A line in the prompt wasn't enough.
 
 ## Accomplishments that we're proud of
 
-- A **deterministic decision** for every error code — GREEN auto-reverse under SOP-4.1, AMBER human sign-off under SOP-4.2 / SOP-4.3, RED duplicate block under SOP-5.1 — with the exact clause citations on screen.
-- **Three independent audit trails** for the same event (Forge KVS hash chain, versioned Confluence page, Jira internal note) and a demo where every single one is written live.
-- A Rovo Agent that behaves in a regulated business: it audits, cites, escalates and logs — and refuses to approve an amber case or pay a duplicate.
-- The **same policy engine over Atlassian MCP**, verified with an external MCP client: TZS corridor at 46% coverage with a TZS 217,600,000 shortfall, and a UGX 1,250,000 timeout correctly refused for automated reversal.
-- A real **Marketplace submission** (listing `1628761179`, review ticket `ECOHELP-200146`), a public GitHub repository with a full README, a 3:52 narrated demo video and 14 live screenshots.
+The bit I like most is that the guardrails hold when the agent is involved. I asked the MoMo Compliance Triage Officer to approve a KES 185,000 KYC hold in the live chat. It cited SOP-4.2 and SOP-6.2, said a named human had to sign off, and wrote an audit record with the hash. I then did the sign-off myself in the JSM panel. That's the behaviour I set out to build.
+
+I got the same engine working over MCP with an external client too: TZS came back as CRITICAL at 46% coverage with a 217.6 million shilling shortfall, and a UGX 1.25 million timeout was correctly refused for automated reversal. Getting the panel, the graph, the agent, the audit log and the MCP tools to agree on one decision took most of the work.
+
+Submitting the Marketplace listing and recording the whole thing on a real site were the two things I wanted to walk away with. The listing is at 1628761179 and the review ticket is ECOHELP-200146.
 
 ## What we learned
 
-- In regulated workflows, **the AI should read, cite and escalate — not approve**. The policy check has to live server-side, and the agent should be one more caller of the same engine.
-- **Graceful degradation is a feature.** Graph indexing lag, a missing Confluence connection or a declined scope should never produce a dead end.
-- **Forge's distribution rules shape the product.** Separate judging and Marketplace builds, paid pricing for multi-app apps and the 30-character agent name were all design constraints, not afterthoughts.
-- A **hash chain plus a versioned Confluence page** gives a small team a surprisingly credible audit story without any external infrastructure.
+Policy checks belong on the server. I knew that going in, but building the agent made it real: a language model is very good at sounding confident about a number it didn't check. The backend re-checks every assessment now, and the MCP tools are read-only for the same reason.
+
+I also learned to treat Atlassian's distribution rules as part of the design, not paperwork at the end. The paid-listing requirement, the single-site limit and the install-link restriction all changed what I shipped.
+
+One more thing: fallback paths are worth the extra code. Graph indexing, a missing Confluence connection, a declined scope — any of those could have killed the demo. With the JQL/CQL and cached-SOP fallbacks, the app just tells you which source it used and keeps going.
 
 ## What's next for MoMoOps Guardian
 
-- Implement Atlassian's **Personal Data Reporting API** (audit records store approver display names) ahead of Marketplace review.
-- Make corridor limits, providers and clause mappings editable from a settings page instead of the policy module.
-- More corridors and provider adapters (Airtel Money, Tigo Pesa, MTN MoMo) beyond the UGX / KES / TZS defaults.
-- Payout and ERP integrations behind the same `create-reconciliation-record` guardrails.
-- A Teamwork Graph-native escalation step (assign the named approver automatically) and scheduled SLA digest posts.
+First, the Personal Data Reporting API. The listing says the app stores personal data because audit records keep the approver's name, so that needs to be in place before the Marketplace review asks for it. I'd rather do that than let it block approval.
+
+After that I want corridor limits and providers to be editable from a settings page instead of living in a TypeScript module. More corridors would be next — Airtel Money and Tigo Pesa adapters, then maybe a SACCO corridor — followed by payout integrations that still have to go through the same create-reconciliation-record guardrails. I'd also like the graph to assign the named approver automatically instead of just showing who to escalate to.
 
 ## Experience building with Forge
 

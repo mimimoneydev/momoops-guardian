@@ -24,9 +24,13 @@ Build with context. Ship with confidence.
 
 ## Category
 
-Apps for Specialized Industries
+Apps for Business Teams
 
-I'm submitting into **Apps for Specialized Industries**. MoMoOps Guardian is built for a specific, regulated kind of work: mobile-money operations across African corridors — **UGX (Uganda), KES (Kenya) and TZS (Tanzania)**. When a payment fails — a telco timeout, a KYC Tier-1 hold, a super-agent float delay — Support works in Jira Service Management, Treasury and AML rules live in Confluence, and nobody has the full picture. The app encodes the corridor limits, the SOP clauses and the segregation-of-duties rules, so the decision is the same every time and the evidence is attached to it.
+I'm submitting into **Apps for Business Teams**. MoMoOps Guardian is for the people who actually have to deal with a failed mobile-money payment: support agents in Jira Service Management, treasury staff watching corridor float, and compliance officers reading the SOP in Confluence. None of them needs another dashboard to look at. They need the ticket, the policy clause and the context in front of them at the moment they have to decide.
+
+The category description says "give business teams the context to act decisively" — that's exactly what the panel does. It puts the confidence badge, transaction telemetry, SOP citations and Teamwork Graph context on the issue, and it puts KPIs, corridor health and the audit log on a Confluence page for the people running the business.
+
+I did consider Apps for Specialized Industries, because mobile money is a finance domain with its own rules. But the app is used across teams inside a fintech — support, finance, legal and compliance — rather than by one kind of specialist, and it's built around the context those teams share. That's why I picked this track.
 
 ## Bonus prizes to select
 

@@ -68,6 +68,12 @@ https://github.com/mimimoneydev/momoops-guardian/blob/main/code/src/mcp/mcpServe
 
 That's the MCP server implementation for the three read-only tools. The external client test is in `submission/screenshots/12-mcp-external-client.png` and in the demo video at 02:41–03:13. The Marketplace review ticket (https://ecosystem.atlassian.net/browse/ECOHELP-200146) is separate supporting evidence of the submitted listing, not the selected bonus.
 
+## Best Marketplace published app Bonus Prize URL (supporting evidence)
+
+https://ecosystem.atlassian.net/browse/ECOHELP-200146
+
+That's the Atlassian Marketplace review ticket for MoMoOps Guardian, submitted on 19 Dec 2026. The listing itself is at https://marketplace.atlassian.com/apps/1628761179, but it's still pending approval and only visible to vendor contacts and Marketplace admins, so the ticket is the reliable proof of submission right now.
+
 ## Installation link for judges
 
 ```text

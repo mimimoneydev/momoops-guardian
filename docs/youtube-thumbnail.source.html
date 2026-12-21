@@ -1,0 +1,135 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; font-family: -apple-system, "SF Pro Display", "Helvetica Neue", Arial, sans-serif; color: #fff; }
+  #stage { position: relative; width: 1280px; height: 720px; overflow: hidden;
+    background:
+      radial-gradient(640px 480px at 0% 0%, rgba(34,211,238,.48), transparent 62%),
+      radial-gradient(700px 560px at 100% 100%, rgba(255,176,32,.58), transparent 62%),
+      radial-gradient(560px 560px at 94% 0%, rgba(168,85,247,.55), transparent 65%),
+      linear-gradient(130deg, #0a49ff 0%, #1d5cf0 30%, #4f46e5 62%, #7c3aed 100%);
+  }
+  .dots { position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.16) 1.4px, transparent 1.5px); background-size: 28px 28px; mask-image: linear-gradient(120deg, #000 0%, rgba(0,0,0,.5) 45%, transparent 85%); }
+  .blob { position: absolute; border-radius: 50%; filter: blur(60px); }
+  .blob.a { width: 380px; height: 380px; left: -120px; top: -130px; background: #22d3ee; opacity: .55; }
+  .blob.b { width: 460px; height: 460px; right: -150px; bottom: -180px; background: #ffb020; opacity: .55; }
+  .blob.c { width: 320px; height: 320px; right: 120px; top: -120px; background: #c084fc; opacity: .5; }
+  svg.lines { position: absolute; inset: 0; width: 1280px; height: 720px; }
+
+  .left { position: absolute; left: 62px; top: 44px; width: 680px; }
+  .brand { display: flex; align-items: center; gap: 18px; }
+  .tile { width: 84px; height: 84px; border-radius: 22px; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 18px 34px rgba(6,20,60,.4), inset 0 -4px 0 rgba(12,102,228,.12); }
+  .tile img { width: 60px; height: 60px; }
+  .kicker { font-size: 17px; letter-spacing: 3.2px; text-transform: uppercase; font-weight: 800; line-height: 1.4; }
+  .kicker .g { color: #ffe27a; }
+  .kicker .w { color: rgba(255,255,255,.92); display: block; font-size: 15px; letter-spacing: 2.6px; margin-top: 2px; }
+
+  h1 { margin: 30px 0 0; font-size: 136px; line-height: .9; letter-spacing: -4.5px; font-weight: 900; }
+  h1 .a { color: #ffffff; text-shadow: 0 10px 30px rgba(4,16,60,.35); display: block; }
+  h1 .b { display: block; background: linear-gradient(100deg, #fff3b0 0%, #ffd23f 40%, #ffa51f 100%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 8px 20px rgba(120,50,0,.35)); }
+
+  .desc { margin-top: 22px; font-size: 25px; line-height: 1.36; font-weight: 700; letter-spacing: -.1px; color: #ffffff; width: 670px; }
+  .desc .gold { color: #ffe27a; }
+
+  .lights { display: flex; gap: 9px; margin-top: 22px; }
+  .light { display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 800; letter-spacing: .1px; padding: 9px 12px; border-radius: 11px; color: #fff; box-shadow: 0 10px 22px rgba(6,20,60,.28); white-space: nowrap; }
+  .light i { width: 11px; height: 11px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px rgba(255,255,255,.28); }
+  .light.g { background: linear-gradient(135deg, #16a34a, #22c55e); }
+  .light.a { background: linear-gradient(135deg, #f59e0b, #fbbf24); color: #3b2400; }
+  .light.a i { background: #3b2400; box-shadow: 0 0 0 3px rgba(59,36,0,.18); }
+  .light.r { background: linear-gradient(135deg, #dc2626, #ef4444); }
+
+  .foot { position: absolute; left: 62px; bottom: 26px; font-size: 17px; font-weight: 600; color: rgba(255,255,255,.88); letter-spacing: .1px; display: flex; align-items: center; gap: 11px; white-space: nowrap; }
+  .foot .dot { width: 6px; height: 6px; border-radius: 50%; background: #ffe27a; display: inline-block; flex: none; }
+
+  /* right side */
+  .right { position: absolute; right: 48px; top: 104px; width: 470px; }
+  .card { position: relative; border-radius: 22px; padding: 16px 20px 14px; margin-bottom: 14px; box-shadow: 0 22px 44px rgba(4,16,60,.36); }
+  .card .row { display: flex; align-items: center; justify-content: space-between; }
+  .card .name { font-size: 27px; font-weight: 800; letter-spacing: -.2px; line-height: 1.1; }
+  .card .name small { display: block; font-size: 15px; font-weight: 600; opacity: .8; margin-top: 2px; letter-spacing: .1px; }
+  .card .tag { font-size: 16px; font-weight: 800; letter-spacing: 1px; padding: 6px 12px; border-radius: 999px; white-space: nowrap; }
+  .tag.crit { background: #fee2e2; color: #b91c1c; }
+  .card .big { font-size: 36px; font-weight: 900; letter-spacing: -.8px; }
+  .bar { height: 11px; border-radius: 8px; background: #e2e8f0; margin-top: 10px; overflow: hidden; }
+  .bar i { display: block; height: 100%; border-radius: 8px; background: linear-gradient(90deg, #ef4444, #fb923c); }
+  .card .meta { display: flex; justify-content: space-between; align-items: baseline; margin-top: 8px; font-size: 16px; font-weight: 700; color: #475569; }
+  .card.solid { background: #ffffff; color: #0b1b33; }
+  .card.solid .note { margin-top: 9px; font-size: 14.5px; font-weight: 700; color: #b91c1c; background: #fef2f2; border: 1px solid #fecaca; padding: 7px 11px; border-radius: 10px; }
+
+  .ok-card { background: linear-gradient(135deg, #15803d, #22c55e); color: #fff; display: flex; align-items: center; gap: 14px; padding: 14px 18px; }
+  .ok-card .check { width: 46px; height: 46px; border-radius: 50%; background: rgba(255,255,255,.22); border: 2px solid rgba(255,255,255,.6); display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 900; flex: none; }
+  .ok-card .t1 { font-size: 25px; font-weight: 800; line-height: 1.15; }
+  .ok-card .t2 { font-size: 14px; font-weight: 600; opacity: .94; margin-top: 3px; white-space: nowrap; }
+
+  .ai-card { background: linear-gradient(135deg, #1d4ed8, #7c3aed); color: #fff; display: flex; align-items: center; gap: 14px; padding: 13px 18px; }
+  .ai-card .bot { width: 46px; height: 46px; border-radius: 14px; background: rgba(255,255,255,.18); border: 1.5px solid rgba(255,255,255,.45); display: flex; align-items: center; justify-content: center; font-size: 25px; flex: none; }
+  .ai-card .t1 { font-size: 23px; font-weight: 800; line-height: 1.15; }
+  .ai-card .t2 { font-size: 14px; font-weight: 600; opacity: .94; margin-top: 3px; line-height: 1.32; white-space: nowrap; }
+
+  .corridor-pills { display: flex; gap: 10px; margin-top: 2px; }
+  .cpill { flex: 1; display: flex; align-items: center; justify-content: space-between; font-size: 16px; font-weight: 800; padding: 9px 13px; border-radius: 12px; background: rgba(18,24,72,.38); border: 1.5px solid rgba(255,255,255,.5); }
+  .cpill b { color: #b9f6c8; }
+
+  .coin { position: absolute; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 900; color: #7a4e00; background: radial-gradient(circle at 32% 28%, #fff7c2 0%, #ffd23f 45%, #f59e0b 100%); box-shadow: 0 14px 28px rgba(120,60,0,.35), inset 0 -5px 0 rgba(180,100,0,.25), inset 0 3px 0 rgba(255,255,255,.5); border: 3px solid rgba(255,255,255,.55); z-index: 3; }
+</style></head>
+<body>
+<div id="stage">
+  <div class="dots"></div>
+  <div class="blob a"></div><div class="blob b"></div><div class="blob c"></div>
+
+  <svg class="lines" viewBox="0 0 1280 720" fill="none">
+    <path d="M-40 600 C 230 470, 420 660, 690 545 S 1080 430, 1340 480" stroke="rgba(255,255,255,.22)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-30 650 C 270 520, 460 700, 760 590 S 1120 500, 1330 540" stroke="rgba(255,226,122,.30)" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 14"/>
+    <path d="M 700 -30 C 790 120, 990 110, 1080 280" stroke="rgba(255,255,255,.20)" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="740" cy="92" r="7" fill="rgba(255,255,255,.55)"/>
+    <circle cx="1080" cy="280" r="7" fill="rgba(255,226,122,.8)"/>
+    <circle cx="130" cy="530" r="8" fill="rgba(255,255,255,.5)"/>
+    <circle cx="846" cy="612" r="6" fill="rgba(255,226,122,.75)"/>
+  </svg>
+
+  <!-- coins above the right column -->
+  <div class="coin" style="width:66px;height:66px;left:716px;top:26px;font-size:18px;transform:rotate(-10deg)">UGX</div>
+  <div class="coin" style="width:52px;height:52px;left:792px;top:10px;font-size:14px;transform:rotate(12deg)">KES</div>
+  <div class="coin" style="width:56px;height:56px;left:672px;top:62px;font-size:15px;transform:rotate(8deg)">TZS</div>
+
+  <div class="left">
+    <div class="brand">
+      <div class="tile"><img src="logo.svg" alt=""></div>
+      <div class="kicker"><span class="g">Codegeist 2026</span><span class="w">Atlassian Forge app · Business teams</span></div>
+    </div>
+    <h1><span class="a">MoMoOps</span><span class="b">Guardian</span></h1>
+    <div class="desc">Mobile-money <span class="gold">dispute triage</span>, corridor liquidity &amp; AML/KYC compliance — inside Jira &amp; Confluence.</div>
+    <div class="lights">
+      <div class="light g"><i></i>READY TO REVERSE</div>
+      <div class="light a"><i></i>COMPLIANCE REVIEW</div>
+      <div class="light r"><i></i>DUPLICATE BLOCKED</div>
+    </div>
+  </div>
+
+  <div class="right">
+    <div class="card solid">
+      <div class="row"><div class="name">TZS corridor <small>Tanzania · M-Pesa · Tigo Pesa</small></div><div class="tag crit">CRITICAL</div></div>
+      <div class="bar"><i style="width:46%"></i></div>
+      <div class="meta"><span>Float coverage</span><span class="big" style="color:#dc2626">46%</span></div>
+      <div class="note">Treasury top-up required — shortfall TZS 217.6M (SOP-4.3)</div>
+    </div>
+    <div class="card ok-card">
+      <div class="check">✓</div>
+      <div><div class="t1">Reversal approved &amp; logged</div><div class="t2">Audit #2 · hash 08824c… · Confluence + Jira synced</div></div>
+    </div>
+    <div class="card ai-card">
+      <div class="bot">🤖</div>
+      <div><div class="t1">Rovo Agent</div><div class="t2">MoMo Compliance Triage Officer<br>Cites clauses · never self-approves</div></div>
+    </div>
+    <div class="corridor-pills">
+      <div class="cpill">UGX <b>214%</b></div>
+      <div class="cpill">KES <b>171%</b></div>
+      <div class="cpill">TZS <b style="color:#ffb4ad">46%</b></div>
+    </div>
+  </div>
+
+  <div class="foot"><span class="dot"></span>UGX · KES · TZS corridors<span class="dot"></span>Hash-chained audit log<span class="dot"></span>Atlassian Forge · UI Kit 2 · Teamwork Graph · Rovo Agent · MCP</div>
+</div>
+</body></html>

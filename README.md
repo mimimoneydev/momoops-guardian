@@ -674,7 +674,7 @@ Caveats from Atlassian's distribution docs:
 - **Vendor:** Threadline · developer account `mimimoneyapp@gmail.com`
 - **App icon:** `code/static/icons/momo-guardian.svg`
 - **Demo video, transcript & subtitles:** `submission/MoMoOps-Guardian-Demo-1080p.mp4` · `MoMoOps-Guardian-Demo-Transcript.txt` · `MoMoOps-Guardian-Demo-Subtitles.srt`
-- **Diagrams & artwork:** `docs/architecture.png` · `architecture-flow.gif` · `dataflow.png` · `dataflow.gif` · `summary-card.png` · `social-preview.png` (GitHub social card) · `devpost-thumbnail.png` (1800×1200, 3:2 Devpost thumbnail)
+- **Diagrams & artwork:** `docs/architecture.png` · `architecture-flow.gif` · `dataflow.png` · `dataflow.gif` · `summary-card.png` · `social-preview.png` (GitHub social card) · `devpost-thumbnail.png` (1800×1200, 3:2 Devpost thumbnail) · `youtube-thumbnail.png` (1280×720 YouTube thumbnail)
 - **Atlassian documentation used:** Forge manifest reference, UI Kit 2, Teamwork Graph API and scopes, Rovo Agent / MCP modules, installation-link distribution docs.
 
 ---

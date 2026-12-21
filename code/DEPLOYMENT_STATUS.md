@@ -34,3 +34,11 @@ Because the Marketplace-listed app can no longer use installation-link sharing, 
   https://one-atlas-t3o3e.atlassian.net/wiki/apps/54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9/358453f9-5ae0-40d1-a93f-a2ed0671d017/momo-ops-command-center
 
 Note: the original Marketplace-listed app (`677b4e94-…`, v4 with licensing) still shows the same Developer Console restriction — its installation link stays disabled. The judging app is unlicensed and independent (its own Forge storage; the demo data on the original app does not carry over).
+
+## Public repository & submission assets (2026-12-21)
+
+- GitHub repository (public): https://github.com/mimimoneydev/momoops-guardian — README, LICENSE, `docs/`, `code/`, `judging-app/`, `submission/`
+- GitHub social preview: set from `docs/social-preview.png` (1280×640; served via repository-images.githubusercontent.com as `twitter:image`, card `summary_large_image`)
+- Devpost thumbnail (3:2, 1800×1200): `docs/devpost-thumbnail.png` · YouTube thumbnail (1280×720): `docs/youtube-thumbnail.png`
+- Devpost paste-ready submission copy: `submission/DEVPOST_SUBMISSION.md`
+- Demo video (local master): `submission/MoMoOps-Guardian-Demo-1080p.mp4` (3:52) — hosted YouTube/Loom URL still pending upload

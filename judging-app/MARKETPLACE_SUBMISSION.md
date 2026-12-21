@@ -46,7 +46,7 @@ This guide takes the app from a registered Forge project to a submitted Marketpl
 
 ### 1.3 Evidence to capture
 
-- [ ] 4-minute demo video (follow [`DEMO_SCRIPT.md`](./DEMO_SCRIPT.md)); upload as unlisted/public YouTube or Loom.
+- [x] Demo video recorded (3:52, 1920×1080, narrated): [`../submission/MoMoOps-Guardian-Demo-1080p.mp4`](../submission/MoMoOps-Guardian-Demo-1080p.mp4) — upload to YouTube/Loom and paste the public URL into Devpost + the table in section 4.
 - [ ] 5–8 screenshots at 1440px+ width:
   1. Command Center before seeding (empty state with seeder CTA).
   2. Command Center after seeding (KPIs, corridor cards, TZS critical alert).
@@ -168,9 +168,10 @@ Copy this table into the listing's permission justification section (or adapt to
 
 ### 3.5 Media
 
-- **Video:** 4-minute demo video URL (same as Devpost).
-- **Screenshots:** Use the 8 screenshots listed in section 1.3. Add short captions that name the surface (JSM issue panel, Rovo Agent, Confluence Command Center, external MCP client).
-- **Logo/icon:** Use `static/icons/momo-guardian.svg` (convert to PNG if the listing requires raster).
+- **Video:** demo video — local master `../submission/MoMoOps-Guardian-Demo-1080p.mp4` (3:52, 1920×1080, male voiceover; transcript + subtitles alongside). Upload to YouTube (thumbnail: `../docs/youtube-thumbnail.png`) and paste the public URL here and in Devpost.
+- **Screenshots:** 14 live captures in `../submission/screenshots/` (also embedded in the README). Add short captions that name the surface (JSM issue panel, Rovo Agent, Confluence Command Center, external MCP client).
+- **Logo/icon:** `static/icons/momo-guardian.svg` (banner/thumbnail artwork in `../docs/`).
+- **Public GitHub repository:** https://github.com/mimimoneydev/momoops-guardian — README with architecture and data-flow diagrams, live screenshots, demo video; Devpost thumbnail `../docs/devpost-thumbnail.png` (3:2, 1800×1200).
 
 ---
 
@@ -190,8 +191,9 @@ Copy this table into the listing's permission justification section (or adapt to
 | Marketplace listing URL | https://marketplace.atlassian.com/apps/1628761179 (pending approval — visible only to vendor contacts and Marketplace admins until approved) |
 | Marketplace review ticket URL | https://ecosystem.atlassian.net/browse/ECOHELP-200146 |
 | Date submitted | 2026-12-19 |
+| GitHub repository (public) | https://github.com/mimimoneydev/momoops-guardian |
 | Public installation link (captured before submission) | DISABLED after licensing was enabled and the listing was submitted — Developer Console shows "No link available"; a separate unlicensed copy is required for installation-link sharing |
-| Demo video URL | `<paste here>` |
+| Demo video | Recorded (3:52, 1080p): [submission/MoMoOps-Guardian-Demo-1080p.mp4](../submission/MoMoOps-Guardian-Demo-1080p.mp4) · transcript + subtitles alongside; hosted YouTube/Loom URL still to be pasted. |
 
 > **Do not wait for approval.** Atlassian Marketplace review can take several business days. A submitted listing with a review ticket URL satisfies the "submitted to Marketplace" evidence; final approval is a separate step.
 

@@ -161,7 +161,11 @@ After that I want corridor limits and providers to be editable from a settings p
 
 ## Experience building with Forge
 
-I built the whole product on Forge: **UI Kit 2** for both surfaces, resolver functions with `asUser` context, `@forge/kvs` for the policy snapshot and audit chain, `rovo:agent` with six actions, `rovo:mcp` with three tools, and Teamwork Graph scopes. The CLI validated the manifest with zero errors, and the production deploy + install flow (Jira first, Confluence connected) worked as documented. The main friction was around Rovo/MCP metadata and the installation-link restriction for licensed apps — both are documented in the README so the next team doesn't lose a day to them.
+What worked well was how quickly the core idea turned into something I could actually test. UI Kit 2 gave me two real surfaces — the JSM panel and the Confluence Command Center — without building a frontend from scratch. I put the policy logic in plain TypeScript functions and let five resolvers call them, so the same engine served the panel, the Rovo actions and the MCP tools. `@forge/kvs` was straightforward for seed state and the hash chain, and `api.asUser()` meant I didn't have to invent a permissions model: whatever the signed-in user could see, the app could see. Deploy and install went smoothly once the app was registered — Jira first, Confluence connected on the same site.
+
+The frustrating bits were mostly at the edges. The Rovo module names caught me out: the manifest key is `action`, not `rovo:action`. The agent name had to be trimmed to 30 characters. I hit an `app.rovo` warning that the CLI I'm on still rejects, even though the docs say it becomes required next year. Teamwork Graph scopes are per object type now, and a fresh site needs time to index, so I ended up building a JQL/CQL fallback. The biggest surprise was the installation link — once I enabled licensing and submitted the listing, the Developer Console switched off link sharing. I fixed it by registering a separate unlicensed copy for the judges, but I wish I'd known that on day one.
+
+What I'd improve is the documentation around Rovo/MCP metadata and the install-link rules. The CLI and the docs don't quite agree on `app.rovo`, and the distribution restriction sits in a different section from the Rovo guides. A local KVS emulator would have helped too; I wrote a small in-memory harness to test the audit logic before deploying.
 
 ## How it meets the main technology requirement
 

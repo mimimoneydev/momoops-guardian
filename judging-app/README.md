@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/mimimoneydev/momoops-guardian"><img alt="GitHub repository" src="https://img.shields.io/badge/GitHub-mimimoneydev%2Fmomoops--guardian-181717?logo=github&logoColor=white"></a>
   <img alt="Atlassian Forge" src="https://img.shields.io/badge/Atlassian-Forge-0052CC?logo=atlassian&logoColor=white">
   <img alt="UI Kit 2" src="https://img.shields.io/badge/UI%20Kit-2-2684FF">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white">
@@ -48,7 +49,7 @@
 | 🎬 **Demo video** — 3:52, 1920×1080, male voiceover | [`../submission/MoMoOps-Guardian-Demo-1080p.mp4`](../submission/MoMoOps-Guardian-Demo-1080p.mp4) · [transcript](../submission/MoMoOps-Guardian-Demo-Transcript.txt) · [subtitles](../submission/MoMoOps-Guardian-Demo-Subtitles.srt) |
 | 🏪 **Marketplace listing** — pending Atlassian approval | [marketplace.atlassian.com/apps/1628761179](https://marketplace.atlassian.com/apps/1628761179) · review ticket [ECOHELP-200146](https://ecosystem.atlassian.net/browse/ECOHELP-200146) |
 | 🖼️ **Live screenshots** | [14 captures further down in this README](#4-screenshots--the-app-working-live) |
-| 📦 **Repository** | `./` (app source) · `judging-app/` (unlicensed judging twin) · `docs/` (diagrams, screenshots) · `submission/` (video, evidence) |
+| 📦 **Repository** | **[github.com/mimimoneydev/momoops-guardian](https://github.com/mimimoneydev/momoops-guardian)** — `./` (app source) · `judging-app/` (unlicensed judging twin) · `docs/` (diagrams, screenshots) · `submission/` (video, evidence) |
 
 <details>
 <summary><b>📋 Copy the raw links</b> (installation link &amp; demo site URL)</summary>
@@ -669,7 +670,7 @@ Caveats from Atlassian's distribution docs:
 
 ## 13. Credits & links
 
-- **Built for:** Codegeist 2026 — *Apps for Business Teams* (Atlassian)
+- **GitHub repository:** [github.com/mimimoneydev/momoops-guardian](https://github.com/mimimoneydev/momoops-guardian)
 - **Vendor:** Threadline · developer account `mimimoneyapp@gmail.com`
 - **App icon:** `./static/icons/momo-guardian.svg`
 - **Demo video, transcript & subtitles:** `../submission/MoMoOps-Guardian-Demo-1080p.mp4` · `MoMoOps-Guardian-Demo-Transcript.txt` · `MoMoOps-Guardian-Demo-Subtitles.srt`

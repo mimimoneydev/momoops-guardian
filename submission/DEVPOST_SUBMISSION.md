@@ -74,8 +74,9 @@ Public repository with the Forge app source (`code/`), the unlicensed judging tw
 
 ## App ID (Developer Console)
 
-Judging app (the one behind the installation link): `ari:cloud:ecosystem::app/54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9`
-Marketplace-listed app (separate registration, licensing enabled): `ari:cloud:ecosystem::app/677b4e94-bfb7-4fa6-a07d-d79824284765`
+The app the judges install is `momoops-guardian-demo`, and its app ID is `ari:cloud:ecosystem::app/54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9`. I found it in the Developer Console at developer.atlassian.com/console/myapps → MoMoOps Guardian demo → Overview; it's also the first `id:` line in `judging-app/manifest.yml`. That's the ID that matches the installation link above, so it's the one to use for testing.
+
+I submitted a separate licensed build to the Marketplace as well. Its ID is `ari:cloud:ecosystem::app/677b4e94-bfb7-4fa6-a07d-d79824284765` (the first `id:` in `code/manifest.yml`). Atlassian disables installation-link sharing once a licensed app is submitted, so judges should install the unlicensed copy. The listing itself is at https://marketplace.atlassian.com/apps/1628761179.
 
 ## Public YouTube video
 

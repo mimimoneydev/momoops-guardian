@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Forge build / local state
+.forge/
+dist/
+build/
+out/
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# Coverage
+coverage/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

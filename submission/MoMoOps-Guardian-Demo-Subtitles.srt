@@ -1,0 +1,139 @@
+1
+00:00:00,900 --> 00:00:07,020
+African mobile money moves billions across UGX, KES and TZS corridors every day.
+
+2
+00:00:07,400 --> 00:00:12,870
+When a payment fails, the full picture is scattered across teams, tickets, and policy documents.
+
+3
+00:00:14,020 --> 00:00:19,520
+Meet MoMoOps Guardian: an Atlassian Forge app that turns that chaos into one controlled workflow.
+
+4
+00:00:19,900 --> 00:00:25,640
+One click seeds the Confluence SOP, the reconciliation audit log, and three live disputes.
+
+5
+00:00:26,020 --> 00:00:32,360
+A UGX telco timeout, a KES KYC hold, and a TZS agent float delay.
+
+6
+00:00:32,740 --> 00:00:37,730
+Treasury can already see the TZS corridor at 46% of its minimum float.
+
+7
+00:00:39,060 --> 00:00:42,520
+Now step into the support agent's seat on the stuck UGX payment.
+
+8
+00:00:42,900 --> 00:00:47,340
+The panel gives a settlement confidence badge: green, ready to reverse.
+
+9
+00:00:47,720 --> 00:00:56,650
+Telemetry confirms the wallet was debited, the merchant was never settled, and UGX 480,000 sits under the UGX 1,000,000 auto-reversal limit.
+
+10
+00:00:57,030 --> 00:01:03,890
+Rovo checks the Confluence SOP and cites SOP-4.1, SOP-5.1 and SOP-6.1.
+
+11
+00:01:04,270 --> 00:01:10,730
+Teamwork Graph adds the missing context: related disputes, the governing policy page, and the people to escalate to.
+
+12
+00:01:11,110 --> 00:01:15,020
+Run the Rovo compliance audit, then approve and log the reversal.
+
+13
+00:01:15,400 --> 00:01:23,820
+A hash-chained audit row is written to Confluence, an internal note is posted to Jira, and a second approval is blocked. One dispute, one payout.
+
+14
+00:01:24,780 --> 00:01:27,420
+The Rovo Agent follows the same controls.
+
+15
+00:01:27,800 --> 00:01:38,600
+Asked to audit the UGX dispute, the MoMo Compliance Triage Officer verifies the transaction, checks it against the SOP, and finds it already approved. A second approval is refused.
+
+16
+00:01:38,980 --> 00:01:49,160
+Asked to approve the amber KES case, the agent will not self-approve. It cites SOP-4.2 and SOP-6.2, and points to the named human sign-off on record.
+
+17
+00:01:55,660 --> 00:02:01,370
+This is the part that matters in a regulated business. The agent does not get to approve an amber case.
+
+18
+00:02:01,750 --> 00:02:08,730
+In the JSM panel, the compliance officer reviews the evidence, clicks Review and Sign Off Reversal, and confirms.
+
+19
+00:02:09,110 --> 00:02:14,490
+The audit record captures who approved, when, the policy clauses, and the tamper-evident hash.
+
+20
+00:02:14,870 --> 00:02:19,650
+It is written to the Confluence audit log, and posted as an internal note on the Jira ticket.
+
+21
+00:02:23,940 --> 00:02:28,960
+The TZS corridor is critical, so the same control routes the float top-up to Treasury.
+
+22
+00:02:29,340 --> 00:02:33,950
+A named human Treasury approver authorizes it, and the audit trail records the decision.
+
+23
+00:02:34,330 --> 00:02:37,790
+Every corridor, every decision, one controlled workflow.
+
+24
+00:02:42,140 --> 00:02:46,410
+The same policy engine is available over Atlassian's MCP server.
+
+25
+00:02:46,790 --> 00:02:53,320
+External AI clients can check corridor liquidity and test reversal thresholds before anyone authorizes a payout.
+
+26
+00:02:53,700 --> 00:03:00,970
+TZS shows critical: 46% coverage, and a shortfall of TZS 217.6 million.
+
+27
+00:03:01,350 --> 00:03:08,430
+And a UGX 1.25 million timeout is above the auto-reversal limit, so automated reversal is not permitted.
+
+28
+00:03:08,810 --> 00:03:12,220
+These tools are read-only. No funds move from MCP.
+
+29
+00:03:14,140 --> 00:03:22,080
+Back in the Command Center, the picture has changed: zero open disputes, four reconciliation records, and every decision visible newest first.
+
+30
+00:03:22,460 --> 00:03:27,670
+The immutable audit log records the actor, policy clauses, hash and sync status.
+
+31
+00:03:28,050 --> 00:03:33,570
+The full audit log also lives on its own Confluence page: versioned, append-only and hash-chained.
+
+32
+00:03:33,950 --> 00:03:40,690
+MoMoOps Guardian is built with Forge UI Kit 2, Teamwork Graph, a Rovo Agent and Atlassian MCP.
+
+33
+00:03:41,070 --> 00:03:43,450
+Submitted to the Atlassian Marketplace.
+
+34
+00:03:45,840 --> 00:03:47,710
+MoMoOps Guardian.
+
+35
+00:03:48,090 --> 00:03:50,800
+Build with context. Ship with confidence.

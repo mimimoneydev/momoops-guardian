@@ -1,0 +1,95 @@
+MoMoOps Guardian — Demo Video Transcript
+==============================================================================
+Video file : MoMoOps-Guardian-Demo-1080p.mp4
+Duration   : 03:52.2 (3 minutes 52 seconds)
+Format     : 1920x1080 Full HD, 25 fps, H.264 + AAC stereo
+Narrator   : Male neural voice (en-US-AndrewNeural), English
+Product    : MoMoOps Guardian — Atlassian Forge app (UI Kit 2, Teamwork Graph, Rovo Agent, Atlassian MCP)
+Demo site  : one-atlas-t3o3e.atlassian.net (judging app momoops-guardian-demo)
+
+------------------------------------------------------------------------------
+[00:00.0] INTRO
+ON SCREEN: Animated title card: MoMoOps Guardian — Build with context. Ship with confidence. (Forge UI Kit 2 · Teamwork Graph · Rovo Agent · Atlassian MCP · Confluence audit log)
+
+[00:00.9] African mobile money moves billions across UGX, KES and TZS corridors every day.
+[00:07.4] When a payment fails, the full picture is scattered across teams, tickets, and policy documents.
+
+------------------------------------------------------------------------------
+[00:13.5] COMMAND CENTER AND ONE-CLICK SEED
+ON SCREEN: Confluence Command Center. Empty state → click "Seed Live FinTech Demo Data" → dashboard with KPIs, corridor health cards (UGX 214%, KES 171%, TZS CRITICAL 46%) and the three seeded disputes (CLSD-13/14/15).
+
+[00:14.0] Meet MoMoOps Guardian: an Atlassian Forge app that turns that chaos into one controlled workflow.
+[00:19.9] One click seeds the Confluence SOP, the reconciliation audit log, and three live disputes.
+[00:26.0] A UGX telco timeout, a KES KYC hold, and a TZS agent float delay.
+[00:32.7] Treasury can already see the TZS corridor at 46% of its minimum float.
+
+------------------------------------------------------------------------------
+[00:38.6] UGX JSM PANEL: AUDIT AND AUTOMATED REVERSAL
+ON SCREEN: Jira Service Management issue panel for the UGX dispute (CLSD-13): settlement confidence READY TO REVERSE, transaction telemetry, Rovo policy checks (SOP-4.1, SOP-5.1, SOP-6.1), Teamwork Graph context, Run Rovo Compliance Audit, Approve & Log Reversal to Confluence, success notice with audit record #2.
+
+[00:39.1] Now step into the support agent's seat on the stuck UGX payment.
+[00:42.9] The panel gives a settlement confidence badge: green, ready to reverse.
+[00:47.7] Telemetry confirms the wallet was debited, the merchant was never settled, and UGX 480,000 sits under the UGX 1,000,000 auto-reversal limit.
+[00:57.0] Rovo checks the Confluence SOP and cites SOP-4.1, SOP-5.1 and SOP-6.1.
+[01:04.3] Teamwork Graph adds the missing context: related disputes, the governing policy page, and the people to escalate to.
+[01:11.1] Run the Rovo compliance audit, then approve and log the reversal.
+[01:15.4] A hash-chained audit row is written to Confluence, an internal note is posted to Jira, and a second approval is blocked. One dispute, one payout.
+
+------------------------------------------------------------------------------
+[01:24.3] ROVO AGENT: GUARDRAILS IN ACTION
+ON SCREEN: Rovo chat with the MoMo Compliance Triage Officer. Prompt 1 audits CLSD-13: READY TO REVERSE (Already Processed), second approval refused, audit record sequence 2. Prompt 2 asks to approve CLSD-14: COMPLIANCE REVIEW REQUIRED, cites SOP-4.2 and SOP-6.2, points to the named human sign-off.
+
+[01:24.8] The Rovo Agent follows the same controls.
+[01:27.8] Asked to audit the UGX dispute, the MoMo Compliance Triage Officer verifies the transaction, checks it against the SOP, and finds it already approved. A second approval is refused.
+[01:39.0] Asked to approve the amber KES case, the agent will not self-approve. It cites SOP-4.2 and SOP-6.2, and points to the named human sign-off on record.
+
+------------------------------------------------------------------------------
+[01:55.2] HUMAN COMPLIANCE SIGN-OFF (KES)
+ON SCREEN: JSM issue panel for the KES dispute (CLSD-14): amber COMPLIANCE REVIEW REQUIRED banner, policy checks, Review & Sign Off Reversal → confirmation box → Confirm Compliance Sign-Off → success notice with audit record #3.
+
+[01:55.7] This is the part that matters in a regulated business. The agent does not get to approve an amber case.
+[02:01.8] In the JSM panel, the compliance officer reviews the evidence, clicks Review and Sign Off Reversal, and confirms.
+[02:09.1] The audit record captures who approved, when, the policy clauses, and the tamper-evident hash.
+[02:14.9] It is written to the Confluence audit log, and posted as an internal note on the Jira ticket.
+
+------------------------------------------------------------------------------
+[02:23.4] TREASURY FLOAT TOP-UP (TZS)
+ON SCREEN: JSM issue panel for the TZS dispute (CLSD-15): Treasury float top-up required (SOP-4.3), Confirm human Treasury authorization → Confirm Treasury Sign-Off → success notice with audit record #4.
+
+[02:23.9] The TZS corridor is critical, so the same control routes the float top-up to Treasury.
+[02:29.3] A named human Treasury approver authorizes it, and the audit trail records the decision.
+[02:34.3] Every corridor, every decision, one controlled workflow.
+
+------------------------------------------------------------------------------
+[02:41.6] EXTERNAL AI CLIENT OVER ATLASSIAN MCP
+ON SCREEN: Animated terminal: external AI client over Atlassian MCP. tools/call check_corridor_liquidity {"currency":"TZS"} and tools/call validate_reversal_threshold {"amount":1250000,"currency":"UGX","errorCode":"ERR_TELCO_TIMEOUT_504"} with their JSON results.
+
+[02:42.1] The same policy engine is available over Atlassian's MCP server.
+[02:46.8] External AI clients can check corridor liquidity and test reversal thresholds before anyone authorizes a payout.
+[02:53.7] TZS shows critical: 46% coverage, and a shortfall of TZS 217.6 million.
+[03:01.3] And a UGX 1.25 million timeout is above the auto-reversal limit, so automated reversal is not permitted.
+[03:08.8] These tools are read-only. No funds move from MCP.
+
+------------------------------------------------------------------------------
+[03:13.6] AUDIT TRAIL AND MARKETPLACE READINESS
+ON SCREEN: Refreshed Command Center (0 open disputes, 4 audit records), immutable reconciliation audit logs table, Confluence page "MoMoOps Reconciliation Audit Log 2026 — Judging Demo", and the Atlassian Marketplace listing (pending approval, review ticket ECOHELP-200146).
+
+[03:14.1] Back in the Command Center, the picture has changed: zero open disputes, four reconciliation records, and every decision visible newest first.
+[03:22.5] The immutable audit log records the actor, policy clauses, hash and sync status.
+[03:28.0] The full audit log also lives on its own Confluence page: versioned, append-only and hash-chained.
+[03:33.9] MoMoOps Guardian is built with Forge UI Kit 2, Teamwork Graph, a Rovo Agent and Atlassian MCP.
+[03:41.1] Submitted to the Atlassian Marketplace.
+
+------------------------------------------------------------------------------
+[03:44.6] OUTRO
+ON SCREEN: End card: MoMoOps Guardian — Build with context. Ship with confidence. Marketplace listing 1628761179 · review ticket ECOHELP-200146 · judging installation link in the Devpost submission.
+
+[03:45.8] MoMoOps Guardian.
+[03:48.1] Build with context. Ship with confidence.
+
+==============================================================================
+END OF TRANSCRIPT
+
+Timestamps refer to the final edited video. Speech was generated per sentence and
+placed on the timeline; the on-screen notes describe the live screen recording at
+that point in the video.

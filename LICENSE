@@ -1,0 +1,39 @@
+MoMoOps Guardian — License
+==========================
+
+Copyright (c) 2026 Threadline / MiMi Money ("the Authors"). All rights reserved.
+
+1. APPLICATION LICENCE (ATLASSIAN MARKETPLACE)
+   MoMoOps Guardian is distributed as a commercial app on the Atlassian
+   Marketplace under the Bonterms Standard End User Agreement (the "EULA"),
+   as selected in the Marketplace listing (listing ID 1628761179):
+   https://bonterms.com/standard-eula/
+   Your use of the app is governed by that EULA and by the Atlassian
+   Marketplace Terms of Use. The app is listed as a paid app
+   ("Paid via Atlassian"), version 4.0.0, and supports app version upgrades.
+
+2. SOURCE CODE IN THIS REPOSITORY
+   The source code, documentation, diagrams and screenshots in this repository
+   are provided by the Authors solely for (a) evaluation and judging of the
+   Codegeist 2026 submission and (b) Atlassian Marketplace review. No other
+   right to copy, modify, distribute or commercially exploit the code is
+   granted without the Authors' prior written permission.
+
+3. NO WARRANTY
+   THE SOFTWARE AND MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+   USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+4. DEMO DATA
+   All tickets, transactions, customers, merchants, balances, policies and
+   audit records created by the one-click seeder are simulated demo data.
+   The app moves no real funds and stores no real customer data.
+
+5. THIRD-PARTY COMPONENTS
+   The app is built on Atlassian Forge packages (@forge/api, @forge/react,
+   @forge/bridge, @forge/kvs, @forge/resolver) and Atlassian UI Kit 2 /
+   Atlaskit components, each under their own licences. TypeScript, Node.js
+   and the Forge CLI are used under their respective licences.

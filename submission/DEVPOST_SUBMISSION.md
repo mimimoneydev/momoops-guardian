@@ -32,6 +32,14 @@ The category description says "give business teams the context to act decisively
 
 I did consider Apps for Specialized Industries, because mobile money is a finance domain with its own rules. But the app is used across teams inside a fintech — support, finance, legal and compliance — rather than by one kind of specialist, and it's built around the context those teams share. That's why I picked this track.
 
+## Why this track (Apps for Business Teams)
+
+I chose Apps for Business Teams because a stuck mobile-money payment is a business process problem, not a coding problem. Support has the ticket, treasury has the float numbers, and compliance has the SOP and the KYC rules. Each team can see its own piece, but nobody sees the whole thing at the moment they need to decide whether it's safe to refund someone.
+
+That's the situation the app is built for. The JSM panel gives a support agent the transaction telemetry, the policy clause and the confidence badge without leaving the issue. The Command Center gives treasury the corridor health and the top-up alert. Compliance gets named human sign-off and a versioned audit trail. All of it lives in Jira and Confluence, which is where those teams already work.
+
+I could have gone into Specialized Industries because mobile money is a finance domain. I decided against it because the value here isn't niche domain knowledge — it's giving three different business teams the same context at the same time. The Business Teams description mentions finance, support and legal, and those are exactly the people using this app.
+
 ## Bonus prizes to select
 
 - **Best Agents** — Rovo Agent **MoMo Compliance Triage Officer** (`rovo:agent`, six actions). It audits a dispute, cites the exact Confluence clauses, refuses duplicate payouts, refuses to self-approve amber cases and logs compliant records.

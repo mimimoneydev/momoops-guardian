@@ -42,14 +42,17 @@ I could have gone into Specialized Industries because mobile money is a finance 
 
 ## Bonus prizes to select
 
-- **Best Agents** — Rovo Agent **MoMo Compliance Triage Officer** (`rovo:agent`, six actions). It audits a dispute, cites the exact Confluence clauses, refuses duplicate payouts, refuses to self-approve amber cases and logs compliant records.
-- **Best app with Atlassian MCP** — `rovo:mcp` exposes three read-only tools (`get_dispute_queue_status`, `validate_reversal_threshold`, `check_corridor_liquidity`) at `https://mcp.atlassian.com/forge/<appId>`, verified with an external MCP client.
-- **Best apps with Teamwork Graph integration** — curated GraphQL queries resolve related work items, the governing policy page and escalation owners, with a Jira JQL + Confluence CQL fallback while a new site is indexing.
-- **Best Marketplace published app** — listing `1628761179` submitted 19 Dec 2026, pending Atlassian approval; review ticket `ECOHELP-200146`.
+I'm going with **Best app with Atlassian MCP**.
+
+I thought about all four. The Rovo agent is the part I'm proudest of, and the Marketplace listing is submitted with a review ticket, but those are crowded categories — Rovo is the headline theme of this hackathon and plenty of teams will have an agent, and a lot of entrants will have a listing. MCP is newer, and I think fewer projects will have a server that actually works from an outside client.
+
+Mine does. I exposed three read-only tools through the `rovo:mcp` module — queue status, reversal threshold and corridor liquidity — and connected Claude Code and an MCP CLI client to `https://mcp.atlassian.com/forge/<appId>` with OAuth. I captured the `tools/list` response and the actual JSON for TZS liquidity (CRITICAL, 46%, shortfall TZS 217,600,000) and a UGX 1,250,000 timeout that comes back as not permitted for automated reversal. It's in the demo video too, at 02:41.
+
+The tools are safe for judges to try: they're all GET actions, so nobody can accidentally move money while testing. And they call the same policy engine as the panel, so the answers match what the app shows. That's a bonus entry that's easy to verify and hard to mistake for a stub.
 
 (One submission can win at most one category prize + one bonus prize.)
 
-## Marketplace listing (Best Marketplace published app bonus)
+## Marketplace listing (supporting evidence)
 
 Submitted for listing on 19 Dec 2026 — **pending Atlassian approval**:
 
@@ -59,11 +62,11 @@ Submitted for listing on 19 Dec 2026 — **pending Atlassian approval**:
 - Listed app ID: `ari:cloud:ecosystem::app/677b4e94-bfb7-4fa6-a07d-d79824284765`
 - A separate unlicensed copy (`momoops-guardian-demo`) was registered for judging so the installation link below stays valid.
 
-## Best Marketplace published app Bonus Prize URL
+## Bonus Prize URL
 
-https://ecosystem.atlassian.net/browse/ECOHELP-200146
+https://github.com/mimimoneydev/momoops-guardian/blob/main/code/src/mcp/mcpServer.ts
 
-That's the Atlassian Marketplace review ticket for my listing, MoMoOps Guardian. The listing itself is at https://marketplace.atlassian.com/apps/1628761179, but it is pending approval, so the ticket is the reliable proof of submission right now.
+That's the MCP server implementation for the three read-only tools. The external client test is in `submission/screenshots/12-mcp-external-client.png` and in the demo video at 02:41–03:13. The Marketplace review ticket (https://ecosystem.atlassian.net/browse/ECOHELP-200146) is separate supporting evidence of the submitted listing, not the selected bonus.
 
 ## Installation link for judges
 

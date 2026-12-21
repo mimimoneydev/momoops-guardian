@@ -41,4 +41,4 @@ Note: the original Marketplace-listed app (`677b4e94-…`, v4 with licensing) st
 - GitHub social preview: set from `docs/social-preview.png` (1280×640; served via repository-images.githubusercontent.com as `twitter:image`, card `summary_large_image`)
 - Devpost thumbnail (3:2, 1800×1200): `docs/devpost-thumbnail.png` · YouTube thumbnail (1280×720): `docs/youtube-thumbnail.png`
 - Devpost paste-ready submission copy: `submission/DEVPOST_SUBMISSION.md`
-- Demo video (local master): `submission/MoMoOps-Guardian-Demo-1080p.mp4` (3:52) — hosted YouTube/Loom URL still pending upload
+- Demo video (published): **https://www.youtube.com/watch?v=ceaHpUWXSiA** · local master `submission/MoMoOps-Guardian-Demo-1080p.mp4` (3:52, transcript + subtitles alongside)

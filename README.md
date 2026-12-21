@@ -18,7 +18,7 @@
   <img alt="Node.js 22" src="https://img.shields.io/badge/Node.js-22-339933?logo=nodedotjs&logoColor=white">
   <img alt="Codegeist 2026" src="https://img.shields.io/badge/Codegeist-2026%20%C2%B7%20Apps%20for%20Business%20Teams-FFAB00">
   <img alt="Marketplace listing 1628761179" src="https://img.shields.io/badge/Marketplace-1628761179%20%C2%B7%20pending%20approval-36B37E?logo=atlassian&logoColor=white">
-  <img alt="Demo video 3:52" src="https://img.shields.io/badge/Demo-3%3A52%20Full%20HD-EA4AAA?logo=youtube&logoColor=white">
+  <a href="https://www.youtube.com/watch?v=ceaHpUWXSiA"><img alt="Demo video 3:52" src="https://img.shields.io/badge/Demo-3%3A52%20Full%20HD-EA4AAA?logo=youtube&logoColor=white"></a>
   <img alt="License: Commercial — Bonterms EULA" src="https://img.shields.io/badge/License-Commercial%20%C2%B7%20Bonterms%20EULA-FFAB00">
 </p>
 
@@ -39,14 +39,14 @@
 <p align="center">
   <a href="https://one-atlas-t3o3e.atlassian.net/wiki/apps/54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9/358453f9-5ae0-40d1-a93f-a2ed0671d017/momo-ops-command-center"><img src="https://img.shields.io/badge/OPEN%20DEMO%20SITE-Command%20Center-36B37E?style=for-the-badge&logo=confluence&logoColor=white" alt="Open the preinstalled demo Command Center" height="44"></a>
   &nbsp;&nbsp;
-  <a href="submission/MoMoOps-Guardian-Demo-1080p.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20WATCH%20DEMO-3%3A52%20Full%20HD-EA4AAA?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch the 3:52 demo video" height="44"></a>
+  <a href="https://www.youtube.com/watch?v=ceaHpUWXSiA"><img src="https://img.shields.io/badge/%E2%96%B6%20WATCH%20DEMO-3%3A52%20Full%20HD-EA4AAA?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch the 3:52 demo video" height="44"></a>
 </p>
 
 | | Link |
 | --- | --- |
 | 🔗 **Installation link (judges & review team)** | **[▶ Install MoMoOps Guardian — Jira + Confluence](https://developer.atlassian.com/console/install/54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9?signature=AYABeKT7ShVnvaQsduP%2Bqd3q8voAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBUv7C5lTxxQ%2B%2B8ojJdh0azQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDHeYgt6uQO3Mu3QXSQIBEIA7lh1aQGhYK3yAp6mistVdrad1b8kCQ0rmoTgQYf9saGAY7Z1sj8JiNCzDsof0iclj7jy7Ss2hKcfsNpgAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgEHzcHs7LlPoVD0jwyseVWJAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMT%2BPxz6pcSArw6mE7AgEQgDupgr4T%2Fs9SK7TnOKF9cqLG8nwU3AtSzykkZDeHJMooKrkZQXzyvURrrp%2FbWMYErw7IrMB2vub6zVxGOAAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAdVtdmMO7478FpM7QMl5lfYAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAydfRA6Tn%2Be29U%2BEdYCARCAOyhSfk%2BmOsO9vC%2FNiZD7aMlYU66Q83BVJBP1eU1Kn7QoaVi9ALjgeJpdHHR1%2BzGsyYNkz71V5xysShSmAgAAAAAMAAAQAAAAAAAAAAAAAAAAAIYfWRUMn3wEY3daFdJfCIb%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADLo1OIpKjqQKCJ0PEkT6F6VjlOjdLSF8Gps5aFZxnZf7boNE1uO6jOd%2B5G5Vap9EnKl0gF2x0hal4jEAtbpDjW7dAY%3D&product=jira&product=confluence)** — opens Atlassian's install page for the judging build `momoops-guardian-demo` |
 | 🖥️ **Preinstalled demo site** — already installed & seeded, no setup needed | **[Open the Command Center](https://one-atlas-t3o3e.atlassian.net/wiki/apps/54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9/358453f9-5ae0-40d1-a93f-a2ed0671d017/momo-ops-command-center)** — on `one-atlas-t3o3e.atlassian.net` |
-| 🎬 **Demo video** — 3:52, 1920×1080, male voiceover | [`submission/MoMoOps-Guardian-Demo-1080p.mp4`](submission/MoMoOps-Guardian-Demo-1080p.mp4) · [transcript](submission/MoMoOps-Guardian-Demo-Transcript.txt) · [subtitles](submission/MoMoOps-Guardian-Demo-Subtitles.srt) |
+| 🎬 **Demo video** — 3:52, 1920×1080, male voiceover | [Watch on YouTube](https://www.youtube.com/watch?v=ceaHpUWXSiA) · `submission/MoMoOps-Guardian-Demo-1080p.mp4` · [transcript](submission/MoMoOps-Guardian-Demo-Transcript.txt) · [subtitles](submission/MoMoOps-Guardian-Demo-Subtitles.srt) |
 | 🏪 **Marketplace listing** — pending Atlassian approval | [marketplace.atlassian.com/apps/1628761179](https://marketplace.atlassian.com/apps/1628761179) · review ticket [ECOHELP-200146](https://ecosystem.atlassian.net/browse/ECOHELP-200146) |
 | 🖼️ **Live screenshots** | [14 captures further down in this README](#4-screenshots--the-app-working-live) |
 | 📦 **Repository** | **[github.com/mimimoneydev/momoops-guardian](https://github.com/mimimoneydev/momoops-guardian)** — `code/` (app source) · `judging-app/` (unlicensed judging twin) · `docs/` (diagrams, screenshots) · `submission/` (video, evidence) |
@@ -231,7 +231,7 @@ All captures below are from the deployed app running on `one-atlas-t3o3e.atlassi
 </tr>
 <tr>
 <td width="50%"><img src="docs/screenshots/04-command-center-audit-log.png" alt="Audit log and Teamwork Graph context"><br><sub><b>Audit log + Teamwork Graph</b> — hash-chained reconciliation rows, related incidents, governing policy pages and escalation owners.</sub></td>
-<td width="50%"><sub>📽️ <b>See it move:</b> the <a href="submission/MoMoOps-Guardian-Demo-1080p.mp4">3:52 demo video</a> shows the live seeding, the TZS alert and the audit trail being written.</sub></td>
+<td width="50%"><sub>📽️ <b>See it move:</b> the <a href="https://www.youtube.com/watch?v=ceaHpUWXSiA">3:52 demo video</a> shows the live seeding, the TZS alert and the audit trail being written.</sub></td>
 </tr>
 </table>
 
@@ -271,7 +271,7 @@ All captures below are from the deployed app running on `one-atlas-t3o3e.atlassi
 <table>
 <tr>
 <td width="50%"><img src="docs/screenshots/12-mcp-external-client.png" alt="External MCP client tool calls"><br><sub><b>Read-only MCP tools</b> — <code>check_corridor_liquidity</code> (TZS: CRITICAL, 46%, shortfall TZS 217,600,000) and <code>validate_reversal_threshold</code> (UGX 1,250,000 → automated reversal not permitted).</sub></td>
-<td width="50%"><sub>Captured JSON responses are stored in <code>submission/evidence/mcp/</code>. The same calls appear animated in <a href="submission/MoMoOps-Guardian-Demo-1080p.mp4">the demo video</a> (02:41–03:13).</sub></td>
+<td width="50%"><sub>Captured JSON responses are stored in <code>submission/evidence/mcp/</code>. The same calls appear animated in <a href="https://www.youtube.com/watch?v=ceaHpUWXSiA">the demo video</a> (02:41–03:13).</sub></td>
 </tr>
 </table>
 
@@ -611,7 +611,7 @@ Caveats from Atlassian's distribution docs:
 - `tsc --noEmit` passes with `@forge/react@12.6.2` UI Kit 2 types, `@forge/api@8.6.1`, `@forge/kvs@2.1.5`, `@forge/resolver@2.0.2`, and `@forge/bridge@7.5.1`.
 - `manifest.yml` validates against the Forge CLI 16.2.0 manifest schema with **0 errors and 0 warnings** (local `@forge/manifest` validation; `forge lint` itself requires a registered app ID because it resolves the app from the server).
 - Backend domain logic was exercised with an in-memory KVS + mocked Jira/JSM/Confluence/Teamwork Graph harness: idempotent seeding, green/amber/red assessments, human sign-off gating, duplicate approval prevention, audit hash chain, Confluence row append, Jira internal notes, Rovo action gating, MCP queue/threshold/liquidity tools, and both Teamwork Graph and JQL/CQL fallback paths passed.
-- **Live verification on `one-atlas-t3o3e.atlassian.net`** (judging build): production deployment, install for Jira + Confluence, seeding, green / amber / red flows, Rovo Agent audit + refusal, external MCP client tool calls, Marketplace listing submission — all captured in the [screenshots](#4-screenshots--the-app-working-live) and the [demo video](submission/MoMoOps-Guardian-Demo-1080p.mp4).
+- **Live verification on `one-atlas-t3o3e.atlassian.net`** (judging build): production deployment, install for Jira + Confluence, seeding, green / amber / red flows, Rovo Agent audit + refusal, external MCP client tool calls, Marketplace listing submission — all captured in the [screenshots](#4-screenshots--the-app-working-live) and the [demo video](https://www.youtube.com/watch?v=ceaHpUWXSiA).
 
 ### Security and data handling
 
@@ -646,7 +646,7 @@ Caveats from Atlassian's distribution docs:
 | **Pricing** | Commercial, **Paid via Atlassian** (required for multi-app compatible apps) · EULA: Bonterms Standard End User Agreement |
 | **Privacy & Security questionnaire** | Submitted 2026-12-19 · pending approval · app stores personal data: Yes (approver display name in audit records) |
 | **Judging build (public install link)** | `momoops-guardian-demo` — app ID `54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9` — installed for Jira + Confluence, distribution: sharing with anyone |
-| **Demo video** | [`submission/MoMoOps-Guardian-Demo-1080p.mp4`](submission/MoMoOps-Guardian-Demo-1080p.mp4) — 3:52, 1920×1080, male voiceover · [transcript](submission/MoMoOps-Guardian-Demo-Transcript.txt) · [subtitles](submission/MoMoOps-Guardian-Demo-Subtitles.srt) |
+| **Demo video** | [Watch on YouTube](https://www.youtube.com/watch?v=ceaHpUWXSiA) · `submission/MoMoOps-Guardian-Demo-1080p.mp4` — 3:52, 1920×1080, male voiceover · [transcript](submission/MoMoOps-Guardian-Demo-Transcript.txt) · [subtitles](submission/MoMoOps-Guardian-Demo-Subtitles.srt) |
 | **Evidence pack** | `submission/screenshots/` (14 captures) · `submission/evidence/mcp/` (raw MCP JSON responses) |
 | **Detailed logs** | [`MARKETPLACE_SUBMISSION.md`](code/MARKETPLACE_SUBMISSION.md) · [`DEPLOYMENT_STATUS.md`](code/DEPLOYMENT_STATUS.md) · [`DEMO_SCRIPT.md`](code/DEMO_SCRIPT.md) |
 
@@ -673,7 +673,7 @@ Caveats from Atlassian's distribution docs:
 - **GitHub repository:** [github.com/mimimoneydev/momoops-guardian](https://github.com/mimimoneydev/momoops-guardian)
 - **Vendor:** Threadline · developer account `mimimoneyapp@gmail.com`
 - **App icon:** `code/static/icons/momo-guardian.svg`
-- **Demo video, transcript & subtitles:** `submission/MoMoOps-Guardian-Demo-1080p.mp4` · `MoMoOps-Guardian-Demo-Transcript.txt` · `MoMoOps-Guardian-Demo-Subtitles.srt`
+- **Demo video (YouTube):** [https://www.youtube.com/watch?v=ceaHpUWXSiA](https://www.youtube.com/watch?v=ceaHpUWXSiA) · local master `submission/MoMoOps-Guardian-Demo-1080p.mp4` · `MoMoOps-Guardian-Demo-Transcript.txt` · `MoMoOps-Guardian-Demo-Subtitles.srt`
 - **Devpost submission copy (paste-ready):** [`submission/DEVPOST_SUBMISSION.md`](submission/DEVPOST_SUBMISSION.md) — every field incl. installation link, GitHub URL, video, testing steps
 - **Diagrams & artwork:** `docs/architecture.png` · `architecture-flow.gif` · `dataflow.png` · `dataflow.gif` · `summary-card.png` · `social-preview.png` (GitHub social card) · `devpost-thumbnail.png` (1800×1200, 3:2 Devpost thumbnail) · `youtube-thumbnail.png` (1280×720 YouTube thumbnail)
 - **Atlassian documentation used:** Forge manifest reference, UI Kit 2, Teamwork Graph API and scopes, Rovo Agent / MCP modules, installation-link distribution docs.
@@ -696,7 +696,7 @@ Caveats from Atlassian's distribution docs:
 | 🔌 | **Atlassian MCP** | Three read-only tools at `https://mcp.atlassian.com/forge/<appId>` for Claude Code, Cursor, Claude Desktop and Rovo Studio. |
 | 🕸️ | **Teamwork Graph** | Related disputes, governing policy pages and escalation owners — with a Jira JQL + Confluence CQL fallback. |
 | 🔗 | **Audit trail** | Hash-chained records in Forge KVS + a versioned Confluence page + Jira internal notes — three independent trails. |
-| 🖼️ | **Live proof** | [14 screenshots](#4-screenshots--the-app-working-live) and a [3:52 narrated demo video](submission/MoMoOps-Guardian-Demo-1080p.mp4). |
+| 🖼️ | **Live proof** | [14 screenshots](#4-screenshots--the-app-working-live) and a [3:52 narrated demo video](https://www.youtube.com/watch?v=ceaHpUWXSiA). |
 | 🏪 | **Marketplace** | Listing `1628761179`, version 4.0.0 PUBLIC, pending approval — review ticket [ECOHELP-200146](https://ecosystem.atlassian.net/browse/ECOHELP-200146). |
 | 📜 | **License** | Commercial — Bonterms Standard End User Agreement · [`LICENSE`](LICENSE). |
 

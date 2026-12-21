@@ -1,8 +1,8 @@
 # Devpost submission — MoMoOps Guardian (paste-ready)
 
-> Copy each block into the matching Devpost field. Everything is final except the
-> **public YouTube URL** (upload `submission/MoMoOps-Guardian-Demo-1080p.mp4`, use
-> `docs/youtube-thumbnail.png` as the thumbnail, then paste the `youtu.be` link).
+> Copy each block into the matching Devpost field. Everything is final, including the
+> published demo video: **https://www.youtube.com/watch?v=ceaHpUWXSiA**
+> (thumbnail: `docs/youtube-thumbnail.png`).
 > Devpost itself is behind a login + Cloudflare check, so the form has to be
 > submitted from your browser — this file is the copy to paste from.
 
@@ -79,7 +79,7 @@ Marketplace-listed app (separate registration, licensing enabled): `ari:cloud:ec
 
 ## Public YouTube video
 
-`<paste the public youtu.be URL after uploading submission/MoMoOps-Guardian-Demo-1080p.mp4 — use docs/youtube-thumbnail.png as the thumbnail>`
+https://www.youtube.com/watch?v=ceaHpUWXSiA
 
 ## Built with
 
@@ -172,7 +172,7 @@ No credentials are needed — the demo data is created by one click and the app 
 
 ## Additional media
 
-- **Demo video (3:52, 1920×1080, narrated):** `submission/MoMoOps-Guardian-Demo-1080p.mp4` · transcript `submission/MoMoOps-Guardian-Demo-Transcript.txt` · subtitles `submission/MoMoOps-Guardian-Demo-Subtitles.srt`
+- **Demo video (3:52, 1920×1080, narrated):** [https://www.youtube.com/watch?v=ceaHpUWXSiA](https://www.youtube.com/watch?v=ceaHpUWXSiA) · local master `submission/MoMoOps-Guardian-Demo-1080p.mp4` · transcript `submission/MoMoOps-Guardian-Demo-Transcript.txt` · subtitles `submission/MoMoOps-Guardian-Demo-Subtitles.srt`
 - **Devpost thumbnail (3:2, 1800×1200):** `docs/devpost-thumbnail.png` · **YouTube thumbnail (1280×720):** `docs/youtube-thumbnail.png`
 - **Screenshots (14 live captures):** `submission/screenshots/` — Command Center (empty state, KPIs, TZS alert, disputes, audit log + graph), JSM panel (green path, telemetry, checks, duplicate block), Confluence audit log, Rovo Agent (response + audit record), external MCP client, Marketplace listing
 - **Architecture diagram (static + animated GIF):** `docs/architecture.png` · `docs/architecture-flow.gif`

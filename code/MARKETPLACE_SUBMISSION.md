@@ -46,7 +46,7 @@ This guide takes the app from a registered Forge project to a submitted Marketpl
 
 ### 1.3 Evidence to capture
 
-- [x] Demo video recorded (3:52, 1920×1080, narrated): [`../submission/MoMoOps-Guardian-Demo-1080p.mp4`](../submission/MoMoOps-Guardian-Demo-1080p.mp4) — upload to YouTube/Loom and paste the public URL into Devpost + the table in section 4.
+- [x] Demo video recorded (3:52, 1920×1080, narrated): [`../submission/MoMoOps-Guardian-Demo-1080p.mp4`](../submission/MoMoOps-Guardian-Demo-1080p.mp4) — published at **https://www.youtube.com/watch?v=ceaHpUWXSiA**
 - [ ] 5–8 screenshots at 1440px+ width:
   1. Command Center before seeding (empty state with seeder CTA).
   2. Command Center after seeding (KPIs, corridor cards, TZS critical alert).
@@ -168,7 +168,7 @@ Copy this table into the listing's permission justification section (or adapt to
 
 ### 3.5 Media
 
-- **Video:** demo video — local master `../submission/MoMoOps-Guardian-Demo-1080p.mp4` (3:52, 1920×1080, male voiceover; transcript + subtitles alongside). Upload to YouTube (thumbnail: `../docs/youtube-thumbnail.png`) and paste the public URL here and in Devpost.
+- **Video:** demo video — local master `../submission/MoMoOps-Guardian-Demo-1080p.mp4` (3:52, 1920×1080, male voiceover; transcript + subtitles alongside). Published at **https://www.youtube.com/watch?v=ceaHpUWXSiA** (thumbnail: `../docs/youtube-thumbnail.png`).
 - **Screenshots:** 14 live captures in `../submission/screenshots/` (also embedded in the README). Add short captions that name the surface (JSM issue panel, Rovo Agent, Confluence Command Center, external MCP client).
 - **Logo/icon:** `static/icons/momo-guardian.svg` (banner/thumbnail artwork in `../docs/`).
 - **Public GitHub repository:** https://github.com/mimimoneydev/momoops-guardian — README with architecture and data-flow diagrams, live screenshots, demo video; Devpost thumbnail `../docs/devpost-thumbnail.png` (3:2, 1800×1200).
@@ -193,7 +193,7 @@ Copy this table into the listing's permission justification section (or adapt to
 | Date submitted | 2026-12-19 |
 | GitHub repository (public) | https://github.com/mimimoneydev/momoops-guardian |
 | Public installation link (judging copy) | Separate unlicensed app `momoops-guardian-demo` (ID `54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9`): https://developer.atlassian.com/console/install/54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9?signature=AYABeKT7ShVnvaQsduP%2Bqd3q8voAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBUv7C5lTxxQ%2B%2B8ojJdh0azQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDHeYgt6uQO3Mu3QXSQIBEIA7lh1aQGhYK3yAp6mistVdrad1b8kCQ0rmoTgQYf9saGAY7Z1sj8JiNCzDsof0iclj7jy7Ss2hKcfsNpgAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgEHzcHs7LlPoVD0jwyseVWJAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMT%2BPxz6pcSArw6mE7AgEQgDupgr4T%2Fs9SK7TnOKF9cqLG8nwU3AtSzykkZDeHJMooKrkZQXzyvURrrp%2FbWMYErw7IrMB2vub6zVxGOAAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAdVtdmMO7478FpM7QMl5lfYAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAydfRA6Tn%2Be29U%2BEdYCARCAOyhSfk%2BmOsO9vC%2FNiZD7aMlYU66Q83BVJBP1eU1Kn7QoaVi9ALjgeJpdHHR1%2BzGsyYNkz71V5xysShSmAgAAAAAMAAAQAAAAAAAAAAAAAAAAAIYfWRUMn3wEY3daFdJfCIb%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADLo1OIpKjqQKCJ0PEkT6F6VjlOjdLSF8Gps5aFZxnZf7boNE1uO6jOd%2B5G5Vap9EnKl0gF2x0hal4jEAtbpDjW7dAY%3D&product=jira&product=confluence |
-| Demo video | Local master: [submission/MoMoOps-Guardian-Demo-1080p.mp4](../submission/MoMoOps-Guardian-Demo-1080p.mp4) — 3:52, 1920×1080, male voiceover, animated intro/outro. Transcript: [submission/MoMoOps-Guardian-Demo-Transcript.txt](../submission/MoMoOps-Guardian-Demo-Transcript.txt) · Subtitles: [submission/MoMoOps-Guardian-Demo-Subtitles.srt](../submission/MoMoOps-Guardian-Demo-Subtitles.srt). Hosted URL (YouTube/Loom) still to be pasted here. |
+| Demo video | Local master: [submission/MoMoOps-Guardian-Demo-1080p.mp4](../submission/MoMoOps-Guardian-Demo-1080p.mp4) — 3:52, 1920×1080, male voiceover, animated intro/outro. Transcript: [submission/MoMoOps-Guardian-Demo-Transcript.txt](../submission/MoMoOps-Guardian-Demo-Transcript.txt) · Subtitles: [submission/MoMoOps-Guardian-Demo-Subtitles.srt](../submission/MoMoOps-Guardian-Demo-Subtitles.srt). **YouTube: https://www.youtube.com/watch?v=ceaHpUWXSiA** |
 
 > **Do not wait for approval.** Atlassian Marketplace review can take several business days. A submitted listing with a review ticket URL satisfies the "submitted to Marketplace" evidence; final approval is a separate step.
 

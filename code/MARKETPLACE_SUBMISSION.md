@@ -21,33 +21,33 @@ This guide takes the app from a registered Forge project to a submitted Marketpl
 
 ### 1.1 Code and deployment
 
-- [ ] `npm install` completes with no errors.
-- [ ] `npm run typecheck` passes.
-- [ ] `forge register momoops-guardian` has replaced the placeholder `app.id` in `manifest.yml`.
-- [ ] `forge lint` passes (it resolves the registered app; it will fail with `APP_NOT_FOUND` while the placeholder UUID is still present).
-- [ ] `forge deploy --environment production` succeeds.
-- [ ] App installed on the production environment on your demo site:
+- [x] `npm install` completes with no errors.
+- [x] `npm run typecheck` passes.
+- [x] `forge register momoops-guardian` has replaced the placeholder `app.id` in `manifest.yml`. — both shipped manifests already contain real IDs
+- [x] `forge lint` passes (it resolves the registered app; it will fail with `APP_NOT_FOUND` while the placeholder UUID is still present). — verified 2026-12-21: 0 errors, 1 known warning (`app.rovo` required by 2027-01-05)
+- [x] `forge deploy --environment production` succeeds. — v4.0.0 (build 4000000) deployed 2026-12-19
+- [x] App installed on the production environment on your demo site: — judging copy is v4 on the demo site; Marketplace-listed app's site install is still v3
   - `forge install --environment production --site <your-site>.atlassian.net --product Jira --confirm-scopes`
   - `forge install --environment production --site <your-site>.atlassian.net --product Confluence --confirm-scopes`
-- [ ] Organization admin has granted the three Teamwork Graph scopes (`read:graph:issue:jira`, `read:graph:page:confluence`, `read:graph:user:atlassian`).
-- [ ] Rovo is activated on the site.
+- [x] Organization admin has granted the three Teamwork Graph scopes (`read:graph:issue:jira`, `read:graph:page:confluence`, `read:graph:user:atlassian`).
+- [x] Rovo is activated on the site.
 
 ### 1.2 Functional verification on the production install
 
-- [ ] **Confluence → Apps → MoMoOps Command Center** loads.
-- [ ] **Seed Live FinTech Demo Data** creates the SOP page, the audit log page and three dispute tickets; warnings are empty or understood.
-- [ ] UGX ticket shows green `READY TO REVERSE`; KES and TZS show amber `COMPLIANCE REVIEW REQUIRED`; manual duplicate ticket shows red `BLOCKED — DUPLICATE/AML FLAG`.
-- [ ] **Run Rovo Compliance Audit** appends an audit row and posts an internal note.
-- [ ] **Approve & Log Reversal to Confluence** works once and blocks a second approval.
-- [ ] KES sign-off requires the inline human confirmation step; TZS sign-off says Treasury top-up.
-- [ ] Rovo Agent **MoMo Compliance Triage Officer** responds in chat, calls actions, and cites SOP clauses.
-- [ ] External MCP client lists and calls the three tools after the admin enables them under **Connected apps → Tools**.
+- [x] **Confluence → Apps → MoMoOps Command Center** loads.
+- [x] **Seed Live FinTech Demo Data** creates the SOP page, the audit log page and three dispute tickets; warnings are empty or understood.
+- [x] UGX ticket shows green `READY TO REVERSE`; KES and TZS show amber `COMPLIANCE REVIEW REQUIRED`; manual duplicate ticket shows red `BLOCKED — DUPLICATE/AML FLAG`.
+- [x] **Run Rovo Compliance Audit** appends an audit row and posts an internal note.
+- [x] **Approve & Log Reversal to Confluence** works once and blocks a second approval.
+- [x] KES sign-off requires the inline human confirmation step; TZS sign-off says Treasury top-up.
+- [x] Rovo Agent **MoMo Compliance Triage Officer** responds in chat, calls actions, and cites SOP clauses.
+- [x] External MCP client lists and calls the three tools after the admin enables them under **Connected apps → Tools**.
 - [ ] No browser console or Forge log errors during the flow (`forge logs`).
 
 ### 1.3 Evidence to capture
 
 - [x] Demo video recorded (3:52, 1920×1080, narrated): [`../submission/MoMoOps-Guardian-Demo-1080p.mp4`](../submission/MoMoOps-Guardian-Demo-1080p.mp4) — published at **https://www.youtube.com/watch?v=ceaHpUWXSiA**
-- [ ] 5–8 screenshots at 1440px+ width:
+- [x] 5–8 screenshots at 1440px+ width: — 14 live captures in `submission/screenshots/`
   1. Command Center before seeding (empty state with seeder CTA).
   2. Command Center after seeding (KPIs, corridor cards, TZS critical alert).
   3. JSM issue panel for the UGX ticket (green banner + telemetry).
@@ -56,8 +56,8 @@ This guide takes the app from a registered Forge project to a submitted Marketpl
   6. KES human sign-off confirmation box.
   7. Confluence reconciliation audit log page with appended rows.
   8. External MCP client showing a tool call for `check_corridor_liquidity` or `validate_reversal_threshold`.
-- [ ] Public installation link copied (before submitting).
-- [ ] Marketplace review ticket URL (after submitting).
+- [x] Public installation link copied (before submitting). — ACTIVE judging link in README and Devpost copy
+- [x] Marketplace review ticket URL (after submitting). — `ECOHELP-200146`
 
 ---
 

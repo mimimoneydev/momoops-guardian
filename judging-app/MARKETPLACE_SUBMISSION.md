@@ -21,33 +21,33 @@ This guide takes the app from a registered Forge project to a submitted Marketpl
 
 ### 1.1 Code and deployment
 
-- [ ] `npm install` completes with no errors.
-- [ ] `npm run typecheck` passes.
-- [ ] `forge register momoops-guardian` has replaced the placeholder `app.id` in `manifest.yml`.
-- [ ] `forge lint` passes (it resolves the registered app; it will fail with `APP_NOT_FOUND` while the placeholder UUID is still present).
-- [ ] `forge deploy --environment production` succeeds.
-- [ ] App installed on the production environment on your demo site:
+- [x] `npm install` completes with no errors.
+- [x] `npm run typecheck` passes.
+- [x] `forge register momoops-guardian` has replaced the placeholder `app.id` in `manifest.yml`. — both shipped manifests already contain real IDs
+- [x] `forge lint` passes (it resolves the registered app; it will fail with `APP_NOT_FOUND` while the placeholder UUID is still present). — verified 2026-12-21: 0 errors, 1 known warning (`app.rovo` required by 2027-01-05)
+- [x] `forge deploy --environment production` succeeds. — v4.0.0 (build 4000000) deployed 2026-12-19
+- [x] App installed on the production environment on your demo site: — judging copy is v4 on the demo site; Marketplace-listed app's site install is still v3
   - `forge install --environment production --site <your-site>.atlassian.net --product Jira --confirm-scopes`
   - `forge install --environment production --site <your-site>.atlassian.net --product Confluence --confirm-scopes`
-- [ ] Organization admin has granted the three Teamwork Graph scopes (`read:graph:issue:jira`, `read:graph:page:confluence`, `read:graph:user:atlassian`).
-- [ ] Rovo is activated on the site.
+- [x] Organization admin has granted the three Teamwork Graph scopes (`read:graph:issue:jira`, `read:graph:page:confluence`, `read:graph:user:atlassian`).
+- [x] Rovo is activated on the site.
 
 ### 1.2 Functional verification on the production install
 
-- [ ] **Confluence → Apps → MoMoOps Command Center** loads.
-- [ ] **Seed Live FinTech Demo Data** creates the SOP page, the audit log page and three dispute tickets; warnings are empty or understood.
-- [ ] UGX ticket shows green `READY TO REVERSE`; KES and TZS show amber `COMPLIANCE REVIEW REQUIRED`; manual duplicate ticket shows red `BLOCKED — DUPLICATE/AML FLAG`.
-- [ ] **Run Rovo Compliance Audit** appends an audit row and posts an internal note.
-- [ ] **Approve & Log Reversal to Confluence** works once and blocks a second approval.
-- [ ] KES sign-off requires the inline human confirmation step; TZS sign-off says Treasury top-up.
-- [ ] Rovo Agent **MoMo Compliance Triage Officer** responds in chat, calls actions, and cites SOP clauses.
-- [ ] External MCP client lists and calls the three tools after the admin enables them under **Connected apps → Tools**.
+- [x] **Confluence → Apps → MoMoOps Command Center** loads.
+- [x] **Seed Live FinTech Demo Data** creates the SOP page, the audit log page and three dispute tickets; warnings are empty or understood.
+- [x] UGX ticket shows green `READY TO REVERSE`; KES and TZS show amber `COMPLIANCE REVIEW REQUIRED`; manual duplicate ticket shows red `BLOCKED — DUPLICATE/AML FLAG`.
+- [x] **Run Rovo Compliance Audit** appends an audit row and posts an internal note.
+- [x] **Approve & Log Reversal to Confluence** works once and blocks a second approval.
+- [x] KES sign-off requires the inline human confirmation step; TZS sign-off says Treasury top-up.
+- [x] Rovo Agent **MoMo Compliance Triage Officer** responds in chat, calls actions, and cites SOP clauses.
+- [x] External MCP client lists and calls the three tools after the admin enables them under **Connected apps → Tools**.
 - [ ] No browser console or Forge log errors during the flow (`forge logs`).
 
 ### 1.3 Evidence to capture
 
 - [x] Demo video recorded (3:52, 1920×1080, narrated): [`../submission/MoMoOps-Guardian-Demo-1080p.mp4`](../submission/MoMoOps-Guardian-Demo-1080p.mp4) — published at **https://www.youtube.com/watch?v=ceaHpUWXSiA**
-- [ ] 5–8 screenshots at 1440px+ width:
+- [x] 5–8 screenshots at 1440px+ width: — 14 live captures in `submission/screenshots/`
   1. Command Center before seeding (empty state with seeder CTA).
   2. Command Center after seeding (KPIs, corridor cards, TZS critical alert).
   3. JSM issue panel for the UGX ticket (green banner + telemetry).
@@ -56,8 +56,8 @@ This guide takes the app from a registered Forge project to a submitted Marketpl
   6. KES human sign-off confirmation box.
   7. Confluence reconciliation audit log page with appended rows.
   8. External MCP client showing a tool call for `check_corridor_liquidity` or `validate_reversal_threshold`.
-- [ ] Public installation link copied (before submitting).
-- [ ] Marketplace review ticket URL (after submitting).
+- [x] Public installation link copied (before submitting). — ACTIVE judging link in README and Devpost copy
+- [x] Marketplace review ticket URL (after submitting). — `ECOHELP-200146`
 
 ---
 
@@ -192,7 +192,7 @@ Copy this table into the listing's permission justification section (or adapt to
 | Marketplace review ticket URL | https://ecosystem.atlassian.net/browse/ECOHELP-200146 |
 | Date submitted | 2026-12-19 |
 | GitHub repository (public) | https://github.com/mimimoneydev/momoops-guardian |
-| Public installation link (captured before submission) | DISABLED after licensing was enabled and the listing was submitted — Developer Console shows "No link available"; a separate unlicensed copy is required for installation-link sharing |
+| Public installation link (judges) | **ACTIVE** — unlicensed judging copy `momoops-guardian-demo` (`54ae5f3e-…`), sharing with anyone: [install for Jira + Confluence](https://developer.atlassian.com/console/install/54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9?signature=AYABeKT7ShVnvaQsduP%2Bqd3q8voAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBUv7C5lTxxQ%2B%2B8ojJdh0azQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDHeYgt6uQO3Mu3QXSQIBEIA7lh1aQGhYK3yAp6mistVdrad1b8kCQ0rmoTgQYf9saGAY7Z1sj8JiNCzDsof0iclj7jy7Ss2hKcfsNpgAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgEHzcHs7LlPoVD0jwyseVWJAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMT%2BPxz6pcSArw6mE7AgEQgDupgr4T%2Fs9SK7TnOKF9cqLG8nwU3AtSzykkZDeHJMooKrkZQXzyvURrrp%2FbWMYErw7IrMB2vub6zVxGOAAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAdVtdmMO7478FpM7QMl5lfYAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAydfRA6Tn%2Be29U%2BEdYCARCAOyhSfk%2BmOsO9vC%2FNiZD7aMlYU66Q83BVJBP1eU1Kn7QoaVi9ALjgeJpdHHR1%2BzGsyYNkz71V5xysShSmAgAAAAAMAAAQAAAAAAAAAAAAAAAAAIYfWRUMn3wEY3daFdJfCIb%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADLo1OIpKjqQKCJ0PEkT6F6VjlOjdLSF8Gps5aFZxnZf7boNE1uO6jOd%2B5G5Vap9EnKl0gF2x0hal4jEAtbpDjW7dAY%3D&product=jira&product=confluence) |
 | Demo video | Recorded (3:52, 1080p): [submission/MoMoOps-Guardian-Demo-1080p.mp4](../submission/MoMoOps-Guardian-Demo-1080p.mp4) · transcript + subtitles alongside; hosted: **https://www.youtube.com/watch?v=ceaHpUWXSiA**. |
 
 > **Do not wait for approval.** Atlassian Marketplace review can take several business days. A submitted listing with a review ticket URL satisfies the "submitted to Marketplace" evidence; final approval is a separate step.

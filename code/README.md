@@ -377,7 +377,7 @@ All captures below are from the deployed app running on `one-atlas-t3o3e.atlassi
         - treasury-aml
   ```
 
-- **App ID:** the shipped `manifest.yml` contains a local placeholder UUID so the project can be linted before registration. `forge register` replaces it with the real app ID. No other file contains the app ID.
+- **App ID:** `code/manifest.yml` contains the real Marketplace app ID `ari:cloud:ecosystem::app/677b4e94-bfb7-4fa6-a07d-d79824284765`; `judging-app/manifest.yml` contains the unlicensed judging app ID `ari:cloud:ecosystem::app/54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9` used by the public installation link. A fresh copy you register yourself will get its own ID from `forge register`.
 
 ### Scopes and why each is needed
 
@@ -624,7 +624,7 @@ Caveats from Atlassian's distribution docs:
 
 | Symptom | Cause / fix |
 | --- | --- |
-| `forge lint` fails with `APP_NOT_FOUND` | `manifest.yml` still has the placeholder UUID. Run `forge register momoops-guardian` first. |
+| `forge lint` fails with `APP_NOT_FOUND` | You are linting a fresh copy whose `manifest.yml` has no registered app ID. Run `forge register <name>` for that copy, or set its ID to a registered app. The two manifests shipped here already contain real IDs. |
 | Seeder warns "No Confluence global space" or page creation fails | Confluence is not connected/installed on the site, or the user lacks space create permission. Run `forge install --site <site> --product Confluence --confirm-scopes`; the app falls back to the cached SOP in Forge storage. |
 | Seeder falls back to Jira issues instead of JSM requests | No JSM service desk/request type exists or the user lacks JSM permissions. Create a service desk with a request type, or accept the Jira fallback (the issue panel works on both). |
 | Teamwork Graph shows "Jira + Confluence fallback" | New sites can take a few minutes to index; scopes may not have been granted; or Rovo/Teamwork Graph is not active. Verify the three graph scopes in **Atlassian Administration → Connected Apps → MoMoOps Guardian → Permissions**, wait a minute, then refresh. |

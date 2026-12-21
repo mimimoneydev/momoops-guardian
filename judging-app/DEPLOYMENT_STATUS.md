@@ -1,50 +1,50 @@
-# MoMoOps Guardian — live deployment status (2026-12-19)
+# MoMoOps Guardian — judging build deployment status (updated 2026-12-21)
 
-- App ID: `ari:cloud:ecosystem::app/677b4e94-bfb7-4fa6-a07d-d79824284765` (developer space: Threadline)
-- Site: https://one-atlas-t3o3e.atlassian.net (Jira + Confluence installed, production environment)
-- Production deployment: **version 4.0.0 (build 4000000)**, deployed 2026-12-19 06:34:55 UTC with `app.licensing.enabled: true` (required for the paid-via-Atlassian Marketplace listing). The site installation is still on **version 3** and Forge lists it as `Outdated app`; the installed v3 still loads and works.
-- Confluence SOP page: https://one-atlas-t3o3e.atlassian.net/wiki/spaces/EO/pages/4161537/East+Africa+Mobile+Money+Reversal+AML+SOP+2026
-- Confluence audit log page: https://one-atlas-t3o3e.atlassian.net/wiki/spaces/EO/pages/4030466/MoMoOps+Reconciliation+Audit+Log+2026
-- Seeded dispute tickets: CLSD-6 (UGX, READY TO REVERSE), CLSD-7 (KES, amber), CLSD-8 (TZS, amber), CLSD-9 (duplicate MOMO-UGX-2B8E19, BLOCKED)
-- Audit records written: #1 Rovo audit (CLSD-6), #2 REVERSAL_APPROVED (CLSD-6), #3 Compliance sign-off (CLSD-7), #4 Treasury sign-off (CLSD-8), #5 REVERSAL_REJECTED (CLSD-9, written by the live Rovo Agent chat test, hash prefix `4eddcc26`)
+This folder (`judging-app/`) is the **unlicensed judging copy** used for the public installation link. It is independent of the Marketplace-listed app (`code/`, ID `ari:cloud:ecosystem::app/677b4e94-bfb7-4fa6-a07d-d79824284765`) and has its own Forge storage.
 
-## Atlassian Marketplace listing (submitted 2026-12-19)
+- Judging app: `momoops-guardian-demo` — app ID `ari:cloud:ecosystem::app/54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9`
+- Site: https://one-atlas-t3o3e.atlassian.net — Jira (required) + Confluence (connected), production environment
+- Production deployment: **v4.0.0 (build 4000000)**, deployed 2026-12-19 07:30 UTC; distribution: **Sharing with anyone**
+- Installed version: **v4.0.0** (current). The Marketplace-listed app's demo-site installation is still v3 ("Outdated app"); that is a separate build.
 
-- Listing ID: `1628761179` — https://marketplace.atlassian.com/apps/1628761179 (pending Atlassian approval; only vendor contacts and Marketplace admins can view the page until approved)
-- Marketplace review ticket: https://ecosystem.atlassian.net/browse/ECOHELP-200146
-- Version submitted: **4.0.0** (build 4000000), PUBLIC, release summary "Initial release: JSM panel, Confluence command center, Rovo agent, MCP tools"
-- Payment model: **Paid via Atlassian** (pricing saved: 50% of Jira price tiers; up to 10 users flat USD 48.5/month, 1–100 users USD 4.85/user/month)
-- License: Commercial; EULA: Bonterms Standard End User Agreement; app version supported: Yes
-- Categories: IT support and service, Security and compliance; Keywords: Artificial Intelligence, Audit, Compliance, IT Support
-- App stores personal data: **Yes** (audit records store the approver's display name; requires the Personal Data Reporting API before/at Marketplace review — not yet implemented)
-- Privacy & Security questionnaire: submitted 2026-12-19 07:07 UTC, pending approval
-- Documentation page: https://telegra.ph/MoMoOps-Guardian--Documentation-12-19
-- Policy / support pages: https://telegra.ph/MoMoOps-Guardian--Privacy-Policy-12-19 , https://telegra.ph/MoMoOps-Guardian--Support-12-19 , https://telegra.ph/MoMoOps-Guardian--Terms-of-Service-12-19
+## Installation link — ACTIVE
 
-## Installation link (DISABLED)
+**[https://developer.atlassian.com/console/install/54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9?signature=AYABeKT7ShVnvaQsduP%2Bqd3q8voAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBUv7C5lTxxQ%2B%2B8ojJdh0azQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDHeYgt6uQO3Mu3QXSQIBEIA7lh1aQGhYK3yAp6mistVdrad1b8kCQ0rmoTgQYf9saGAY7Z1sj8JiNCzDsof0iclj7jy7Ss2hKcfsNpgAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgEHzcHs7LlPoVD0jwyseVWJAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMT%2BPxz6pcSArw6mE7AgEQgDupgr4T%2Fs9SK7TnOKF9cqLG8nwU3AtSzykkZDeHJMooKrkZQXzyvURrrp%2FbWMYErw7IrMB2vub6zVxGOAAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAdVtdmMO7478FpM7QMl5lfYAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAydfRA6Tn%2Be29U%2BEdYCARCAOyhSfk%2BmOsO9vC%2FNiZD7aMlYU66Q83BVJBP1eU1Kn7QoaVi9ALjgeJpdHHR1%2BzGsyYNkz71V5xysShSmAgAAAAAMAAAQAAAAAAAAAAAAAAAAAIYfWRUMn3wEY3daFdJfCIb%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADLo1OIpKjqQKCJ0PEkT6F6VjlOjdLSF8Gps5aFZxnZf7boNE1uO6jOd%2B5G5Vap9EnKl0gF2x0hal4jEAtbpDjW7dAY%3D&product=jira&product=confluence](https://developer.atlassian.com/console/install/54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9?signature=AYABeKT7ShVnvaQsduP%2Bqd3q8voAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBUv7C5lTxxQ%2B%2B8ojJdh0azQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDHeYgt6uQO3Mu3QXSQIBEIA7lh1aQGhYK3yAp6mistVdrad1b8kCQ0rmoTgQYf9saGAY7Z1sj8JiNCzDsof0iclj7jy7Ss2hKcfsNpgAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgEHzcHs7LlPoVD0jwyseVWJAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMT%2BPxz6pcSArw6mE7AgEQgDupgr4T%2Fs9SK7TnOKF9cqLG8nwU3AtSzykkZDeHJMooKrkZQXzyvURrrp%2FbWMYErw7IrMB2vub6zVxGOAAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAdVtdmMO7478FpM7QMl5lfYAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAydfRA6Tn%2Be29U%2BEdYCARCAOyhSfk%2BmOsO9vC%2FNiZD7aMlYU66Q83BVJBP1eU1Kn7QoaVi9ALjgeJpdHHR1%2BzGsyYNkz71V5xysShSmAgAAAAAMAAAQAAAAAAAAAAAAAAAAAIYfWRUMn3wEY3daFdJfCIb%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADLo1OIpKjqQKCJ0PEkT6F6VjlOjdLSF8Gps5aFZxnZf7boNE1uO6jOd%2B5G5Vap9EnKl0gF2x0hal4jEAtbpDjW7dAY%3D&product=jira&product=confluence)**
 
-Once licensing was enabled and the app was submitted to the Marketplace, the Developer Console disabled installation-link sharing:
+Installs into **Jira + Confluence**. Sign in as a site admin, choose your site, approve the scopes. Teamwork Graph scopes need an organization admin; if declined, the app falls back to Jira JQL + Confluence CQL.
 
-> "Editing is restricted — This method is not available for apps currently listed on Marketplace." / "No link available. Your app can only be installed from Marketplace, share the app listing instead."
+Preinstalled demo site (already installed and seeded): **[https://one-atlas-t3o3e.atlassian.net/wiki/apps/54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9/358453f9-5ae0-40d1-a93f-a2ed0671d017/momo-ops-command-center](https://one-atlas-t3o3e.atlassian.net/wiki/apps/54ae5f3e-d33c-41b5-ac35-7b7e6f693bf9/358453f9-5ae0-40d1-a93f-a2ed0671d017/momo-ops-command-center)**
 
-The previously captured link (`https://developer.atlassian.com/console/install/677b4e94-bfb7-4fa6-a07d-d79824284765?signature=...`) no longer works. Atlassian's guidance is to copy the app code and register a **separate unlicensed app** for installation-link sharing. Until such a judging copy exists, use the preinstalled demo site and the demo video as the primary judging artifacts.
+## Seeded demo data (judging app)
 
-## Evidence captured 2026-12-19 (in `../submission/`)
+One click **Seed Live FinTech Demo Data** in the Command Center creates:
 
-- `submission/screenshots/01-command-center.png` … `04-command-center-audit-log.png` — Confluence Command Center (KPIs, corridors incl. TZS CRITICAL 46%, disputes table, audit log / Teamwork Graph fallback)
-- `submission/screenshots/05-jira-panel-ugx.png` … `07-jira-panel-ugx-graph.png` — CLSD-6 panel: green READY TO REVERSE, telemetry, Rovo policy checks + SOP-4.1/5.1/6.1 citations, audit record #2
-- `submission/screenshots/08-jira-panel-duplicate-blocked.png` — CLSD-9 red BLOCKED — DUPLICATE/AML FLAG
-- `submission/screenshots/09-confluence-audit-log.png` — Confluence reconciliation audit log page with appended rows
-- `submission/screenshots/10-rovo-agent-response.png`, `11-rovo-agent-audit-record.png` — live Rovo Agent (MoMo Compliance Triage Officer) response to "Audit Jira issue CLSD-9 and tell me if we can reverse it." Decision BLOCKED, SOP-5.1/SOP-6.1 citations, audit record #5
-- `submission/screenshots/12-mcp-external-client.png` — Atlassian MCP external client test (OAuth 2.1 via MCP CLI Proxy). `tools/list` returned 3 tools; `check_corridor_liquidity(TZS)` → CRITICAL 46%, shortfall TZS 217,600,000; `validate_reversal_threshold(UGX 1,250,000, ERR_TELCO_TIMEOUT_504)` → `automatedReversalPermitted: false`, `COMPLIANCE_REVIEW_REQUIRED`, SOP-4.1/5.1/6.2/6.1; `get_dispute_queue_status` → 0 open disputes
-- `submission/screenshots/13-marketplace-listing-submitted.png` — Marketplace manage page: "pending approval by Atlassian"
-- `submission/evidence/mcp/*.json` — raw MCP JSON-RPC responses
-- MCP tools were enabled in Atlassian Administration → Apps → Sites → one-atlas-t3o3e → Connected apps → MoMoOps Guardian → Tools ("Expose tools to MCP-compatible apps: Enabled").
+- Confluence SOP page *East Africa Mobile Money Reversal & AML SOP 2026* (`EO/4161537`)
+- Confluence page *MoMoOps Reconciliation Audit Log 2026 — Judging Demo* (`EO/4096040`)
+- Three JSM disputes: `CLSD-13` (UGX, green READY TO REVERSE), `CLSD-14` (KES, amber KYC hold), `CLSD-15` (TZS, amber Treasury top-up)
+- Settled-transaction registry entry `MOMO-UGX-2B8E19` for the duplicate-payout block
+
+Verified live: green / amber / red flows, human sign-offs, second-approval block, Rovo Agent audit + refusal, external MCP tools, and the refreshed Command Center (0 open disputes, 4 audit records).
+
+## Marketplace listing (separate, licensed build)
+
+- Listing `1628761179` — https://marketplace.atlassian.com/apps/1628761179 — **pending Atlassian approval**; review ticket https://ecosystem.atlassian.net/browse/ECOHELP-200146
+- Version 4.0.0, PUBLIC, **Paid via Atlassian**, EULA: Bonterms Standard End User Agreement
+- Privacy & Security questionnaire submitted 2026-12-19, pending approval
+- That build has licensing enabled, so its own installation link is disabled — use the judging copy above for evaluation.
+
+## Evidence & assets (2026-12-19 → 21)
+
+- 14 live screenshots: `submission/screenshots/`
+- Demo video (3:52, public): **https://www.youtube.com/watch?v=ceaHpUWXSiA** · transcript + subtitles in `submission/`
+- Raw MCP JSON-RPC responses: `submission/evidence/mcp/`
+- Devpost paste-ready submission copy: `submission/DEVPOST_SUBMISSION.md`
+- Public GitHub repository: https://github.com/mimimoneydev/momoops-guardian
+- Artwork: `docs/devpost-thumbnail.png` (3:2), `docs/youtube-thumbnail.png` (16:9), `docs/social-preview.png` (GitHub social preview set)
 
 ## Still pending
 
-- 4-minute demo video (not recorded; script in `DEMO_SCRIPT.md`)
-- Devpost submission (https://codegeist2026.devpost.com/ — deadline 22 Dec 2026 23:00 GMT+3; requires Devpost login)
-- Optional: separate unlicensed Forge app for installation-link sharing (judging copy); current app's install link is disabled
-- Optional: implement Atlassian Personal Data Reporting API (declared "App stores personal data: Yes")
-- Optional: upgrade the demo-site installation from v3 to v4 (`forge install --upgrade ...`)
+- **Devpost submission** — deadline 22 Dec 2026 23:00 GMT+3; requires Devpost login (paste-ready copy exists).
+- **Atlassian Marketplace approval** of listing `1628761179` and the privacy questionnaire (Atlassian-side).
+- **Atlassian Personal Data Reporting API** — app declares "stores personal data: Yes" (approver display names); needs code + redeploy, deferred until after review.
+- **Optional:** upgrade the Marketplace-listed app's demo-site installation from v3 to v4.
